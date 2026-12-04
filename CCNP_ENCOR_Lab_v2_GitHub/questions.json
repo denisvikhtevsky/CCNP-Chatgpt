@@ -1,0 +1,3393 @@
+[
+  {
+    "id": 1,
+    "topic": "L2 Forwarding",
+    "source": "Книга, стр. 4–7; SWITCH CEF 1",
+    "text": "Какой адрес используется для обычного L2 lookup?",
+    "options": [
+      "Destination MAC",
+      "Source MAC",
+      "Destination IP",
+      "Source IP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Коммутатор изучает Source MAC, а порт назначения определяет по Destination MAC в соответствующем VLAN."
+  },
+  {
+    "id": 2,
+    "topic": "L2 Forwarding",
+    "source": "Книга, стр. 4–7; SWITCH CEF 1",
+    "text": "На Gi1/1 поступил кадр с новым Source MAC в VLAN 10. Что будет изучено?",
+    "options": [
+      "MAC источника → Gi1/1, VLAN 10",
+      "MAC получателя → Gi1/1",
+      "IP источника → Gi1/1",
+      "MAC источника → все VLAN"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "MAC learning связывает адрес источника с входным портом и VLAN."
+  },
+  {
+    "id": 3,
+    "topic": "L2 Forwarding",
+    "source": "Книга, стр. 4–7; SWITCH CEF 1",
+    "text": "В VLAN 10 три активных порта: A, B, C. Кадр пришёл на A, MAC получателя неизвестен. Куда он уйдёт?",
+    "options": [
+      "B и C",
+      "A, B и C",
+      "Только B",
+      "Только CPU"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Unknown unicast flooding выполняется в пределах VLAN, исключая входной порт."
+  },
+  {
+    "id": 4,
+    "topic": "L2 Forwarding",
+    "source": "Книга, стр. 4–7; SWITCH CEF 1",
+    "text": "В таблице MAC адрес получателя находится на том же порту, откуда поступил кадр. Как поступит коммутатор?",
+    "options": [
+      "Не отправит кадр обратно",
+      "Передаст на все порты",
+      "Отправит на шлюз",
+      "Изменит Destination MAC"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "При обычной коммутации кадр не возвращается на входной порт."
+  },
+  {
+    "id": 5,
+    "topic": "L2 Forwarding",
+    "source": "Книга, стр. 4–7; SWITCH CEF 1",
+    "text": "Четыре ПК подключены к одному hub. Сколько общих collision domains образуется?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Hub повторяет сигналы; все четыре устройства используют общую среду."
+  },
+  {
+    "id": 6,
+    "topic": "L2 Forwarding",
+    "source": "Книга, стр. 4–7; SWITCH CEF 1",
+    "text": "Четыре ПК подключены отдельными full-duplex линками к switch. Сколько отдельных сегментов для коллизий в традиционной модели?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "8"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Каждый порт изолирует свой сегмент; на full-duplex Ethernet коллизий нет."
+  },
+  {
+    "id": 7,
+    "topic": "L2 Forwarding",
+    "source": "Книга, стр. 4–7; SWITCH CEF 1",
+    "text": "Что определяет broadcast domain в обычной коммутируемой сети?",
+    "options": [
+      "Границы VLAN",
+      "Число портов",
+      "Скорость интерфейса",
+      "Размер MAC-адреса"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Каждый VLAN представляет отдельный L2 broadcast domain."
+  },
+  {
+    "id": 8,
+    "topic": "L2 Forwarding",
+    "source": "Книга, стр. 4–7; SWITCH CEF 1",
+    "text": "Выбери два признака Ethernet MAC-адреса.",
+    "options": [
+      "48 бит",
+      "6 октетов",
+      "32 бита",
+      "4 октета",
+      "128 бит",
+      "16 октетов",
+      "64 бита",
+      "8 октетов"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Стандартный Ethernet MAC имеет длину 48 бит, то есть 6 октетов."
+  },
+  {
+    "id": 9,
+    "topic": "L2 Forwarding",
+    "source": "Книга, стр. 4–7; SWITCH CEF 1",
+    "text": "Как выглядит Ethernet broadcast MAC?",
+    "options": [
+      "FF:FF:FF:FF:FF:FF",
+      "00:00:00:00:00:00",
+      "01:00:5E:00:00:01",
+      "FE:80:00:00:00:01"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Все 48 бит единичные; кадр распространяется в локальном broadcast domain."
+  },
+  {
+    "id": 10,
+    "topic": "L2 Forwarding",
+    "source": "Книга, стр. 4–7; SWITCH CEF 1",
+    "text": "Что помогает ограничивать пересылку IPv4 multicast только заинтересованным портам?",
+    "options": [
+      "IGMP snooping",
+      "ARP caching",
+      "SDM routing",
+      "Process switching"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "IGMP snooping отслеживает членство получателей в multicast-группах; для IPv6 аналогичную роль играет MLD snooping."
+  },
+  {
+    "id": 11,
+    "topic": "VLAN и 802.1Q",
+    "source": "Книга, стр. 7–14",
+    "text": "Какой размер добавляет тег IEEE 802.1Q?",
+    "options": [
+      "4 байта",
+      "2 байта",
+      "8 байт",
+      "12 байт"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "TPID и TCI занимают по 16 бит, всего 32 бита."
+  },
+  {
+    "id": 12,
+    "topic": "VLAN и 802.1Q",
+    "source": "Книга, стр. 7–14",
+    "text": "Какое значение TPID у стандартного тега 802.1Q?",
+    "options": [
+      "0x8100",
+      "0x0800",
+      "0x86DD",
+      "0x0806"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "0x8100 обозначает 802.1Q; остальные значения относятся к IPv4, IPv6 и ARP."
+  },
+  {
+    "id": 13,
+    "topic": "VLAN и 802.1Q",
+    "source": "Книга, стр. 7–14",
+    "text": "Сколько бит занимает VLAN ID внутри тега?",
+    "options": [
+      "12",
+      "3",
+      "16",
+      "8"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "12 бит дают 4096 кодовых значений, но 0 и 4095 зарезервированы."
+  },
+  {
+    "id": 14,
+    "topic": "VLAN и 802.1Q",
+    "source": "Книга, стр. 7–14",
+    "text": "Какой диапазон соответствует extended VLAN по книге?",
+    "options": [
+      "1006–4094",
+      "1–1001",
+      "1002–1005",
+      "4095–8191"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "VLAN 1006–4094 относятся к extended range; 1002–1005 зарезервированы."
+  },
+  {
+    "id": 15,
+    "topic": "VLAN и 802.1Q",
+    "source": "Книга, стр. 7–14",
+    "text": "Какие поля тега содержат приоритет и допустимость отбрасывания? Выберите два.",
+    "options": [
+      "PCP",
+      "DEI",
+      "TPID",
+      "VLAN ID",
+      "EtherType",
+      "FCS"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "PCP имеет 3 бита, DEI — 1 бит; эти поля используются для QoS и обработки перегрузки."
+  },
+  {
+    "id": 16,
+    "topic": "VLAN и 802.1Q",
+    "source": "Книга, стр. 7–14",
+    "text": "Какая команда назначает access-порту VLAN 30?",
+    "options": [
+      "switchport access vlan 30",
+      "switchport trunk native vlan 30",
+      "vlan 30",
+      "encapsulation dot1q 30"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "В режиме interface команда назначает access VLAN, а switchport mode access фиксирует режим."
+  },
+  {
+    "id": 17,
+    "topic": "VLAN и 802.1Q",
+    "source": "Книга, стр. 7–14",
+    "text": "На trunk разрешены VLAN 10,20. Как добавить VLAN 30, не удалив существующие?",
+    "options": [
+      "switchport trunk allowed vlan add 30",
+      "switchport trunk allowed vlan 30",
+      "switchport access vlan 30",
+      "switchport trunk native vlan 30"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Без add список разрешённых VLAN заменяется, что может вызвать потерю связи."
+  },
+  {
+    "id": 18,
+    "topic": "VLAN и 802.1Q",
+    "source": "Книга, стр. 7–14",
+    "text": "Native VLAN на SW1 — 10, на SW2 — 20. Куда SW2 отнесёт нетегированный кадр с этого trunk?",
+    "options": [
+      "VLAN 20",
+      "VLAN 10",
+      "VLAN 1",
+      "Отбросит всегда"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "При стандартной обработке нетегированный входящий кадр относится к локальному native VLAN; mismatch может нарушить изоляцию."
+  },
+  {
+    "id": 19,
+    "topic": "VLAN и 802.1Q",
+    "source": "Книга, стр. 7–14",
+    "text": "Что произойдёт при исключении VLAN 20 из allowed list единственного trunk между двумя switch?",
+    "options": [
+      "Обычный трафик VLAN 20 через trunk не пройдёт",
+      "VLAN 20 удалится из базы VLAN",
+      "Все VLAN перестанут работать",
+      "VLAN 20 станет native"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Allowed list ограничивает пересылку через конкретный trunk, а не существование VLAN."
+  },
+  {
+    "id": 20,
+    "topic": "VLAN и 802.1Q",
+    "source": "Книга, стр. 7–14",
+    "text": "Какая комбинация нужна для передачи нескольких тегированных VLAN по одному Ethernet-линку?",
+    "options": [
+      "Trunk и согласованные allowed VLAN",
+      "Два access-порта разных VLAN",
+      "Только один SVI",
+      "no switchport на обоих концах"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Trunk переносит несколько VLAN, которые должны быть разрешены на соответствующих портах."
+  },
+  {
+    "id": 21,
+    "topic": "Диагностика L2",
+    "source": "Книга, стр. 8–18; SWITCH CEF 1",
+    "text": "Как вывести компактное соответствие access-портов и VLAN?",
+    "options": [
+      "show vlan brief",
+      "show ip route",
+      "show ip cef",
+      "show sdm prefer"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "show vlan brief отображает VLAN, их состояние и назначенные порты."
+  },
+  {
+    "id": 22,
+    "topic": "Диагностика L2",
+    "source": "Книга, стр. 8–18; SWITCH CEF 1",
+    "text": "Как посмотреть только динамические записи MAC-таблицы?",
+    "options": [
+      "show mac address-table dynamic",
+      "show mac address-table static",
+      "show interfaces trunk",
+      "show ip arp"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Фильтр dynamic исключает статические записи."
+  },
+  {
+    "id": 23,
+    "topic": "Диагностика L2",
+    "source": "Книга, стр. 8–18; SWITCH CEF 1",
+    "text": "Как отфильтровать MAC-таблицу по VLAN 40?",
+    "options": [
+      "show mac address-table vlan 40",
+      "show vlan id 40",
+      "show ip arp 40",
+      "show interfaces vlan 40"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Фильтр vlan ограничивает вывод записями соответствующего VLAN."
+  },
+  {
+    "id": 24,
+    "topic": "Диагностика L2",
+    "source": "Книга, стр. 8–18; SWITCH CEF 1",
+    "text": "В каком поле show interfaces Gi1/0/1 switchport видно фактический режим работы?",
+    "options": [
+      "Operational Mode",
+      "Administrative Mode",
+      "Access Mode VLAN",
+      "Trunking Native Mode VLAN"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Operational Mode показывает фактическое состояние, которое может отличаться от административного."
+  },
+  {
+    "id": 25,
+    "topic": "Диагностика L2",
+    "source": "Книга, стр. 8–18; SWITCH CEF 1",
+    "text": "В show interfaces trunk VLAN 30 есть в allowed list, но отсутствует в списке allowed and active. Что проверить сначала?",
+    "options": [
+      "Существует ли VLAN 30 и активен ли он",
+      "Размер TTL",
+      "Наличие маршрута по умолчанию",
+      "Хеш CEF"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Разрешение на trunk само по себе не означает, что VLAN создан и активен локально."
+  },
+  {
+    "id": 26,
+    "topic": "Диагностика L2",
+    "source": "Книга, стр. 8–18; SWITCH CEF 1",
+    "text": "VLAN 40 есть в allowed and active, но отсутствует в forwarding and not pruned. Что проверить?",
+    "options": [
+      "STP-состояние и pruning",
+      "ARP адрес шлюза",
+      "IPv6 prefix length",
+      "Secondary IP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Последняя секция исключает VLAN, которые не находятся в forwarding или были pruned."
+  },
+  {
+    "id": 27,
+    "topic": "Диагностика L2",
+    "source": "Книга, стр. 8–18; SWITCH CEF 1",
+    "text": "Что может означать наличие 25 динамических MAC за одним портом?",
+    "options": [
+      "За портом может быть другой switch или виртуальный switch",
+      "Порт обязательно неисправен",
+      "Это всегда 25 IP-маршрутов",
+      "Порт не может быть trunk"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Несколько MAC за портом характерны для промежуточного L2-устройства или виртуализации."
+  },
+  {
+    "id": 28,
+    "topic": "Диагностика L2",
+    "source": "Книга, стр. 8–18; SWITCH CEF 1",
+    "text": "Как очистить только динамические MAC-записи VLAN 10?",
+    "options": [
+      "clear mac address-table dynamic vlan 10",
+      "clear ip arp",
+      "no vlan 10",
+      "clear mac address-table dynamic"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Фильтр vlan ограничивает очистку; без фильтра очищаются динамические записи всей таблицы."
+  },
+  {
+    "id": 29,
+    "topic": "Диагностика L2",
+    "source": "Книга, стр. 8–18; SWITCH CEF 1",
+    "text": "Какую команду используют для проверки скорости, duplex и состояния множества switch-портов?",
+    "options": [
+      "show interfaces status",
+      "show ip cef",
+      "show vlan summary",
+      "show running-config vlan"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "show interfaces status выводит компактную информацию о физических портах."
+  },
+  {
+    "id": 30,
+    "topic": "Диагностика L2",
+    "source": "Книга, стр. 8–18; SWITCH CEF 1",
+    "text": "Один MAC изучен в VLAN 10 и VLAN 20. Почему это допустимо?",
+    "options": [
+      "Ключ L2 lookup включает VLAN",
+      "MAC-адрес содержит VLAN ID",
+      "Коммутатор не различает VLAN",
+      "Это всегда признак петли"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "MAC-таблица может хранить один адрес отдельно для разных VLAN."
+  },
+  {
+    "id": 31,
+    "topic": "L3 и ARP",
+    "source": "Книга, стр. 18–21; ROUTE CEF",
+    "text": "PC-A 10.0.0.10/24 передаёт пакет PC-B 10.0.0.20/24. Чей MAC нужен A при обычной локальной связи?",
+    "options": [
+      "PC-B",
+      "Шлюза",
+      "Удалённого маршрутизатора",
+      "Broadcast MAC для всех пакетов"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Узлы одной подсети обмениваются кадрами напрямую после ARP-разрешения."
+  },
+  {
+    "id": 32,
+    "topic": "L3 и ARP",
+    "source": "Книга, стр. 18–21; ROUTE CEF",
+    "text": "PC-A 10.0.0.10/24 отправляет пакет на 10.0.1.20. Какой MAC требуется для первого кадра?",
+    "options": [
+      "MAC локального шлюза",
+      "MAC удалённого PC-B",
+      "MAC DNS-сервера",
+      "MAC всех маршрутизаторов"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Для удалённой сети хост использует MAC своего next-hop, но Destination IP остаётся адресом конечного узла."
+  },
+  {
+    "id": 33,
+    "topic": "L3 и ARP",
+    "source": "Книга, стр. 18–21; ROUTE CEF",
+    "text": "Как обычно доставляется ARP Request в Ethernet?",
+    "options": [
+      "Broadcast",
+      "Unicast только на шлюз",
+      "IPv6 multicast",
+      "Через OSPF"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Если MAC неизвестен, запрос распространяется в локальном L2-сегменте."
+  },
+  {
+    "id": 34,
+    "topic": "L3 и ARP",
+    "source": "Книга, стр. 18–21; ROUTE CEF",
+    "text": "Как обычно возвращается ARP Reply на обычный запрос?",
+    "options": [
+      "Unicast к запросившему узлу",
+      "Broadcast во все VLAN",
+      "Через BGP",
+      "Как ICMP redirect"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Ответ сообщает соответствие IP и MAC запрашивающему узлу."
+  },
+  {
+    "id": 35,
+    "topic": "L3 и ARP",
+    "source": "Книга, стр. 18–21; ROUTE CEF",
+    "text": "Пакет проходит R1 без NAT. Какие поля адресации сохраняются? Выберите два.",
+    "options": [
+      "Source IP",
+      "Destination IP",
+      "Source MAC",
+      "Destination MAC",
+      "VLAN ID",
+      "TTL"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "IP-адреса конечных узлов сохраняются, Ethernet-адреса заменяются на каждом L3 hop."
+  },
+  {
+    "id": 36,
+    "topic": "L3 и ARP",
+    "source": "Книга, стр. 18–21; ROUTE CEF",
+    "text": "R1 пересылает пакет через Gi0/1. Какой Source MAC будет в новом Ethernet-кадре?",
+    "options": [
+      "MAC Gi0/1 маршрутизатора",
+      "MAC исходного ПК",
+      "MAC входного Gi0/0",
+      "MAC конечного получателя"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Исходный MAC в новом кадре принадлежит выходному L3-интерфейсу R1."
+  },
+  {
+    "id": 37,
+    "topic": "L3 и ARP",
+    "source": "Книга, стр. 18–21; ROUTE CEF",
+    "text": "TTL IPv4 равен 7 до входа на R1. Какое значение после обычной пересылки R1?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "0"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "При маршрутизации TTL уменьшается на единицу; обновляется IPv4 header checksum."
+  },
+  {
+    "id": 38,
+    "topic": "L3 и ARP",
+    "source": "Книга, стр. 18–21; ROUTE CEF",
+    "text": "Какие два поля изменяются при обычной IPv4 маршрутизации без NAT? Выберите два.",
+    "options": [
+      "TTL",
+      "IPv4 header checksum",
+      "Source IP",
+      "Destination IP",
+      "TCP destination port",
+      "IP version"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Изменение TTL требует пересчёта контрольной суммы заголовка IPv4."
+  },
+  {
+    "id": 39,
+    "topic": "L3 и ARP",
+    "source": "Книга, стр. 18–21; ROUTE CEF",
+    "text": "Какой маршрут подходит лучше для 192.0.2.130 при наличии 192.0.2.0/24 и 192.0.2.128/25?",
+    "options": [
+      "192.0.2.128/25",
+      "192.0.2.0/24",
+      "Оба всегда одинаково",
+      "Маршрут по умолчанию"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Longest prefix match выбирает наиболее специфичный совпадающий префикс."
+  },
+  {
+    "id": 40,
+    "topic": "L3 и ARP",
+    "source": "Книга, стр. 18–21; ROUTE CEF",
+    "text": "Чем отличается содержимое ARP-таблицы от MAC-таблицы?",
+    "options": [
+      "ARP связывает IPv4 и MAC, MAC-таблица связывает MAC с портом/VLAN",
+      "Обе связывают только IP и VLAN",
+      "ARP хранит маршруты, MAC-таблица — TTL",
+      "ARP связывает порты, MAC-таблица — IP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Это разные структуры, используемые на разных этапах доставки."
+  },
+  {
+    "id": 41,
+    "topic": "IPv4, IPv6 и интерфейсы",
+    "source": "Книга, стр. 20–24",
+    "text": "Каков размер IPv6-адреса?",
+    "options": [
+      "128 бит",
+      "32 бита",
+      "64 бита",
+      "48 бит"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "IPv6 использует 128-битные адреса, IPv4 — 32-битные."
+  },
+  {
+    "id": 42,
+    "topic": "IPv4, IPv6 и интерфейсы",
+    "source": "Книга, стр. 20–24",
+    "text": "Как корректно сократить 2001:0db8:0000:0000:0000:0000:0000:001a?",
+    "options": [
+      "2001:db8::1a",
+      "2001::db8::1a",
+      "2001:db8:1a",
+      "2001:db8::1a00"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Ведущие нули убираются; один непрерывный ряд нулевых групп заменяется на ::."
+  },
+  {
+    "id": 43,
+    "topic": "IPv4, IPv6 и интерфейсы",
+    "source": "Книга, стр. 20–24",
+    "text": "Как назначить дополнительный IPv4-адрес 172.16.1.1/24 тому же интерфейсу?",
+    "options": [
+      "ip address 172.16.1.1 255.255.255.0 secondary",
+      "ip address 172.16.1.1/24",
+      "secondary ip 172.16.1.1",
+      "ipv6 address 172.16.1.1/24"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Ключевое слово secondary сохраняет первичный IPv4-адрес."
+  },
+  {
+    "id": 44,
+    "topic": "IPv4, IPv6 и интерфейсы",
+    "source": "Книга, стр. 20–24",
+    "text": "Каков administrative distance connected route?",
+    "options": [
+      "0",
+      "1",
+      "90",
+      "110"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Connected route имеет AD 0 при работоспособном интерфейсе."
+  },
+  {
+    "id": 45,
+    "topic": "IPv4, IPv6 и интерфейсы",
+    "source": "Книга, стр. 20–24",
+    "text": "Как привязать router subinterface Gi0/0.55 к VLAN 20?",
+    "options": [
+      "encapsulation dot1q 20",
+      "switchport access vlan 20",
+      "interface vlan 55",
+      "encapsulation dot1q 55"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Номер subinterface не обязан совпадать с VLAN ID; привязку задаёт encapsulation."
+  },
+  {
+    "id": 46,
+    "topic": "IPv4, IPv6 и интерфейсы",
+    "source": "Книга, стр. 20–24",
+    "text": "Какая команда создаёт SVI для VLAN 50?",
+    "options": [
+      "interface vlan 50",
+      "interface Gi0/0.50",
+      "switchport mode access",
+      "encapsulation dot1q 50"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "SVI — логический L3-интерфейс VLAN на коммутаторе."
+  },
+  {
+    "id": 47,
+    "topic": "IPv4, IPv6 и интерфейсы",
+    "source": "Книга, стр. 20–24",
+    "text": "SVI VLAN 50 настроен, но VLAN не имеет активных forwarding-портов. Что типично происходит с line protocol?",
+    "options": [
+      "Остаётся down",
+      "Всегда становится up",
+      "Автоматически создаётся trunk",
+      "Меняется IPv4-адрес"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Для типичного SVI с autostate нужен активный L2-порт в соответствующем VLAN, а также отсутствие shutdown."
+  },
+  {
+    "id": 48,
+    "topic": "IPv4, IPv6 и интерфейсы",
+    "source": "Книга, стр. 20–24",
+    "text": "Как перевести физический порт multilayer switch в routed port?",
+    "options": [
+      "no switchport",
+      "switchport mode trunk",
+      "switchport access vlan 1",
+      "no ip cef"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "После no switchport на поддерживаемом порту можно назначать L3-адрес напрямую."
+  },
+  {
+    "id": 49,
+    "topic": "IPv4, IPv6 и интерфейсы",
+    "source": "Книга, стр. 20–24",
+    "text": "Как вывести только строки IPv4-интерфейсов с назначенными адресами в кратком выводе?",
+    "options": [
+      "show ip interface brief | exclude unassigned",
+      "show ipv6 interface brief",
+      "show vlan brief",
+      "show interfaces trunk"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "CLI-фильтр exclude unassigned скрывает строки без IPv4-адреса."
+  },
+  {
+    "id": 50,
+    "topic": "IPv4, IPv6 и интерфейсы",
+    "source": "Книга, стр. 20–24",
+    "text": "Можно ли назначить несколько IPv6-адресов на один интерфейс?",
+    "options": [
+      "Да, повторяя ipv6 address",
+      "Нет, только один",
+      "Да, только с secondary",
+      "Только если порт trunk"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Для нескольких IPv6-адресов повторяют команду ipv6 address; secondary не требуется."
+  },
+  {
+    "id": 51,
+    "topic": "Process, Fast Switching и CEF",
+    "source": "Книга, стр. 25–26; ROUTE CEF",
+    "text": "Что делает Process Switching при обычном транзитном пакете?",
+    "options": [
+      "CPU выполняет lookup и формирует выходной кадр",
+      "ASIC всегда выполняет все операции",
+      "Используется только MAC learning",
+      "Пакет всегда отбрасывается"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Process switching использует общий CPU, включая поиск маршрута и L2-разрешение."
+  },
+  {
+    "id": 52,
+    "topic": "Process, Fast Switching и CEF",
+    "source": "Книга, стр. 25–26; ROUTE CEF",
+    "text": "Как называется процесс классического Cisco IOS, обрабатывающий IP-пакеты в slow path?",
+    "options": [
+      "ip_input",
+      "spanning_tree",
+      "bgp_input",
+      "arp_output"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "В примере главы ip_input обрабатывает IP-пакеты, направленные на CPU."
+  },
+  {
+    "id": 53,
+    "topic": "Process, Fast Switching и CEF",
+    "source": "Книга, стр. 25–26; ROUTE CEF",
+    "text": "Как Fast Switching исторически уменьшал нагрузку?",
+    "options": [
+      "Кэшировал результат пересылки после первого lookup",
+      "Предварительно строил FIB из всей RIB",
+      "Отключал ARP",
+      "Убирал TTL"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Route cache заполнялся по мере прохождения трафика, в отличие от topology-driven CEF."
+  },
+  {
+    "id": 54,
+    "topic": "Process, Fast Switching и CEF",
+    "source": "Книга, стр. 25–26; ROUTE CEF",
+    "text": "Почему множество новых направлений снижает эффективность Fast Switching?",
+    "options": [
+      "Частые cache miss требуют обычной обработки",
+      "TTL растёт",
+      "ARP перестаёт работать",
+      "MAC перестают изучаться"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "При отсутствии подходящей записи CPU заново определяет путь, а затем заполняет кэш."
+  },
+  {
+    "id": 55,
+    "topic": "Process, Fast Switching и CEF",
+    "source": "Книга, стр. 25–26; ROUTE CEF",
+    "text": "Чем CEF принципиально отличается от Fast Switching?",
+    "options": [
+      "FIB заранее формируется из RIB",
+      "CEF требует первый пакет для создания каждого маршрутного префикса",
+      "CEF всегда реализован только ASIC",
+      "CEF не использует next-hop"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "CEF проактивно строит структуру пересылки при изменениях маршрутизации; adjacency может ещё требовать разрешения."
+  },
+  {
+    "id": 56,
+    "topic": "Process, Fast Switching и CEF",
+    "source": "Книга, стр. 25–26; ROUTE CEF",
+    "text": "Что может потребовать punt на CPU? Выберите два.",
+    "options": [
+      "Пакет к самому маршрутизатору",
+      "Неразрешённая adjacency",
+      "Каждый обычный транзитный пакет",
+      "Любой Ethernet unicast",
+      "Каждый пакет с TTL больше 1"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Control-plane traffic и исключения из обычной пересылки могут требовать CPU."
+  },
+  {
+    "id": 57,
+    "topic": "Process, Fast Switching и CEF",
+    "source": "Книга, стр. 25–26; ROUTE CEF",
+    "text": "Почему debug ip packet опасен на загруженном маршрутизаторе?",
+    "options": [
+      "Может существенно нагрузить CPU и выводом ухудшить работу",
+      "Изменяет native VLAN",
+      "Стирает FIB по определению",
+      "Автоматически отключает OSPF"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Отладка с большим объёмом сообщений расходует ресурсы; применяют ограниченные фильтры и осторожность."
+  },
+  {
+    "id": 58,
+    "topic": "Process, Fast Switching и CEF",
+    "source": "Книга, стр. 25–26; ROUTE CEF",
+    "text": "Какой компонент решает, куда пересылать обычный IP-пакет в CEF?",
+    "options": [
+      "FIB и adjacency information",
+      "Только RIB для каждого пакета",
+      "Только MAC-таблица",
+      "Только STP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "FIB определяет направление, adjacency предоставляет данные инкапсуляции."
+  },
+  {
+    "id": 59,
+    "topic": "Process, Fast Switching и CEF",
+    "source": "Книга, стр. 25–26; ROUTE CEF",
+    "text": "Означает ли software CEF, что каждый пакет обязательно process-switched?",
+    "options": [
+      "Нет, CPU может выполнять оптимизированный CEF lookup",
+      "Да, это одно и то же",
+      "Да, если IPv4",
+      "Нет, software CEF никогда не работает на CPU"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Software CEF на программных роутерах использует CPU, но не повторяет обычную рекурсию RIB для каждого пакета."
+  },
+  {
+    "id": 60,
+    "topic": "Process, Fast Switching и CEF",
+    "source": "Книга, стр. 25–26; ROUTE CEF",
+    "text": "Какой эффект даёт аппаратный forwarding engine?",
+    "options": [
+      "Снижает зависимость обычного транзита от общего CPU",
+      "Запрещает динамическую маршрутизацию",
+      "Устраняет необходимость RIB",
+      "Увеличивает TTL пакета"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Специализированный hardware выполняет lookup и пересылку, разгружая общий CPU."
+  },
+  {
+    "id": 61,
+    "topic": "FIB, adjacency и рекурсия",
+    "source": "Книга, стр. 26–29; ROUTE CEF; SWITCH CEF 1",
+    "text": "Из какой структуры строится FIB?",
+    "options": [
+      "RIB",
+      "Только ARP",
+      "STP database",
+      "VLAN database"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "FIB использует выбранную маршрутную информацию RIB и разрешённые next-hop."
+  },
+  {
+    "id": 62,
+    "topic": "FIB, adjacency и рекурсия",
+    "source": "Книга, стр. 26–29; ROUTE CEF; SWITCH CEF 1",
+    "text": "Что является обычным источником IPv4 Ethernet adjacency information?",
+    "options": [
+      "ARP cache",
+      "OSPF LSDB",
+      "VTP database",
+      "TCP socket table"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "ARP даёт соответствие next-hop IPv4 и MAC; дополнительно известен выходной интерфейс и его L2-данные."
+  },
+  {
+    "id": 63,
+    "topic": "FIB, adjacency и рекурсия",
+    "source": "Книга, стр. 26–29; ROUTE CEF; SWITCH CEF 1",
+    "text": "RIB: 203.0.113.0/24 via 10.2.0.9; 10.2.0.0/24 via 10.1.0.2; 10.1.0.0/24 connected Gi0/0. Какой непосредственный next-hop разрешит CEF?",
+    "options": [
+      "10.1.0.2",
+      "10.2.0.9",
+      "203.0.113.1",
+      "10.1.0.0"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Рекурсия заканчивается в connected сети; 10.1.0.2 — непосредственно доступный сосед."
+  },
+  {
+    "id": 64,
+    "topic": "FIB, adjacency и рекурсия",
+    "source": "Книга, стр. 26–29; ROUTE CEF; SWITCH CEF 1",
+    "text": "В предыдущей логике изменился маршрут к промежуточной сети и теперь next-hop 10.1.0.3. Что должна сделать FIB?",
+    "options": [
+      "Обновить зависимые forwarding entries",
+      "Ждать нового пользовательского потока для каждой записи",
+      "Оставить старый next-hop навсегда",
+      "Удалить все VLAN"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "CEF отражает изменение RIB, включая рекурсивно зависимые префиксы."
+  },
+  {
+    "id": 65,
+    "topic": "FIB, adjacency и рекурсия",
+    "source": "Книга, стр. 26–29; ROUTE CEF; SWITCH CEF 1",
+    "text": "Для connected сети 192.0.2.0/24 ещё нет ARP-записи для хоста .25. Какое действие связано с glean adjacency?",
+    "options": [
+      "Инициировать разрешение L2-адреса",
+      "Переслать с MAC FF:FF:FF:FF:FF:FF как обычный IP-трафик",
+      "Считать хост локальным интерфейсом R1",
+      "Заменить IP назначения на .1"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Glean указывает на connected сегмент, где для конкретного получателя необходимо разрешить L2-адрес. Не всякое отсутствие маршрута является glean."
+  },
+  {
+    "id": 66,
+    "topic": "FIB, adjacency и рекурсия",
+    "source": "Книга, стр. 26–29; ROUTE CEF; SWITCH CEF 1",
+    "text": "Зачем ограничивают частоту punt при незавершённых adjacency?",
+    "options": [
+      "Чтобы защитить CPU от перегрузки",
+      "Чтобы увеличить размер CAM",
+      "Чтобы избежать VLAN tagging",
+      "Чтобы повысить AD connected"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Rate limiting защищает ресурсы control plane; часть пакетов при этом может быть отброшена."
+  },
+  {
+    "id": 67,
+    "topic": "FIB, adjacency и рекурсия",
+    "source": "Книга, стр. 26–29; ROUTE CEF; SWITCH CEF 1",
+    "text": "Как посмотреть CEF-запись для конкретного IPv4 назначения?",
+    "options": [
+      "show ip cef 203.0.113.25",
+      "show ip arp 203.0.113.25",
+      "show vlan id 25",
+      "show interfaces trunk"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "show ip cef показывает forwarding information для указанного назначения; ARP показывает соответствие IP/MAC."
+  },
+  {
+    "id": 68,
+    "topic": "FIB, adjacency и рекурсия",
+    "source": "Книга, стр. 26–29; ROUTE CEF; SWITCH CEF 1",
+    "text": "R1 знает MAC соседа, а FIB указывает на него для 50 префиксов. Что позволяет adjacency table?",
+    "options": [
+      "Переиспользовать данные L2 rewrite для общего next-hop",
+      "Создать 50 VLAN автоматически",
+      "Заменить все префиксы одним MAC в RIB",
+      "Удалить необходимость IP lookup"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Множество префиксов может ссылаться на одну adjacency; это упрощает обновление L2-данных."
+  },
+  {
+    "id": 69,
+    "topic": "FIB, adjacency и рекурсия",
+    "source": "Книга, стр. 26–29; ROUTE CEF; SWITCH CEF 1",
+    "text": "Какой компонент хранит готовые данные для Ethernet frame rewrite?",
+    "options": [
+      "Adjacency table",
+      "RIB",
+      "VTP revision",
+      "STP root ID"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Adjacency содержит сведения для выходной инкапсуляции, включая MAC next-hop и выходной интерфейс."
+  },
+  {
+    "id": 70,
+    "topic": "FIB, adjacency и рекурсия",
+    "source": "Книга, стр. 26–29; ROUTE CEF; SWITCH CEF 1",
+    "text": "В FIB имеются 10.0.0.0/8 и 10.1.0.0/16. Куда направится пакет к 10.1.2.3?",
+    "options": [
+      "По записи /16",
+      "По записи /8",
+      "На CPU всегда",
+      "По обоим независимо от ECMP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "CEF использует наиболее специфичный совпадающий префикс, /16."
+  },
+  {
+    "id": 71,
+    "topic": "CAM, TCAM и VMR",
+    "source": "Книга, стр. 16, 26–27; SWITCH CEF 1–2",
+    "text": "В чём принцип content-addressable memory?",
+    "options": [
+      "Поиск по содержимому, а не по обычному адресу ячейки",
+      "Только последовательный поиск файлов",
+      "Хранение только IPv6",
+      "Поиск по TTL"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "CAM поддерживает быстрый аппаратный поиск по ключу."
+  },
+  {
+    "id": 72,
+    "topic": "CAM, TCAM и VMR",
+    "source": "Книга, стр. 16, 26–27; SWITCH CEF 1–2",
+    "text": "Какие состояния используются в ternary matching?",
+    "options": [
+      "0, 1, X",
+      "0, 1, 2",
+      "A, B, C",
+      "Только 0 и 1"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "X означает don't care: соответствующий бит не участвует в сравнении."
+  },
+  {
+    "id": 73,
+    "topic": "CAM, TCAM и VMR",
+    "source": "Книга, стр. 16, 26–27; SWITCH CEF 1–2",
+    "text": "Как TCAM упрощает проверку ACL с масками?",
+    "options": [
+      "Может сопоставлять значимые биты и игнорировать остальные",
+      "Требует отдельную строку для каждого возможного IPv4",
+      "Всегда заменяет ACL таблицей ARP",
+      "Не проверяет заголовки"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Маскирование позволяет сопоставлять множество адресов одним шаблоном."
+  },
+  {
+    "id": 74,
+    "topic": "CAM, TCAM и VMR",
+    "source": "Книга, стр. 16, 26–27; SWITCH CEF 1–2",
+    "text": "Какому набору двоичных значений соответствует шаблон 101X?",
+    "options": [
+      "1010 и 1011",
+      "1000 и 1001",
+      "0101 и 1101",
+      "Только 1010"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "X допускает оба значения последнего бита."
+  },
+  {
+    "id": 75,
+    "topic": "CAM, TCAM и VMR",
+    "source": "Книга, стр. 16, 26–27; SWITCH CEF 1–2",
+    "text": "Какому множеству последнего октета соответствует TCAM-шаблон 1100XXXX?",
+    "options": [
+      "192–207",
+      "192–223",
+      "128–191",
+      "200–215"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Первые четыре бита фиксированы: 128+64=192; ещё 4 бита дают 16 значений."
+  },
+  {
+    "id": 76,
+    "topic": "CAM, TCAM и VMR",
+    "source": "Книга, стр. 16, 26–27; SWITCH CEF 1–2",
+    "text": "Что означает VMR?",
+    "options": [
+      "Value, Mask, Result",
+      "VLAN, MAC, Route",
+      "Virtual Memory Router",
+      "Value, Metric, RIB"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Value задаёт ключ, Mask — сравниваемые биты, Result — действие или указатель."
+  },
+  {
+    "id": 77,
+    "topic": "CAM, TCAM и VMR",
+    "source": "Книга, стр. 16, 26–27; SWITCH CEF 1–2",
+    "text": "Что представляет Result в записи VMR?",
+    "options": [
+      "Действие или указатель при совпадении",
+      "Только номер VLAN",
+      "Длину IPv6-адреса",
+      "Входной TTL"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Результат может означать permit/drop, перенаправление на policer или другую запись."
+  },
+  {
+    "id": 78,
+    "topic": "CAM, TCAM и VMR",
+    "source": "Книга, стр. 16, 26–27; SWITCH CEF 1–2",
+    "text": "Почему TCAM подходит для высокоскоростного поиска по многим правилам?",
+    "options": [
+      "Аппаратное параллельное сопоставление",
+      "Все правила обязательно исполняет CPU последовательно",
+      "TCAM использует DNS",
+      "Все маски заменяются /32"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Аппаратный lookup обеспечивает предсказуемую производительность в пределах ёмкости и архитектуры."
+  },
+  {
+    "id": 79,
+    "topic": "CAM, TCAM и VMR",
+    "source": "Книга, стр. 16, 26–27; SWITCH CEF 1–2",
+    "text": "Какие задачи могут использовать TCAM-ресурсы? Выберите два.",
+    "options": [
+      "ACL matching",
+      "IP prefix lookup",
+      "Хранение файлов IOS",
+      "Зарядка аккумулятора",
+      "Ведение консольного журнала"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Таблицы аппаратного forwarding и классификация ACL используют специализированную память; реализация зависит от платформы."
+  },
+  {
+    "id": 80,
+    "topic": "CAM, TCAM и VMR",
+    "source": "Книга, стр. 16, 26–27; SWITCH CEF 1–2",
+    "text": "Почему IPv6-записи могут снижать доступную ёмкость hardware tables?",
+    "options": [
+      "Более широкие ключи могут занимать несколько аппаратных записей",
+      "IPv6 всегда выключает ASIC",
+      "Каждый адрес создаёт VLAN",
+      "IPv6 не поддерживает маски"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Точный коэффициент зависит от ASIC, типа записи и шаблона, поэтому нельзя переносить цифры одной платформы на другую."
+  },
+  {
+    "id": 81,
+    "topic": "SDM и troubleshooting",
+    "source": "Книга, стр. 30–31; SWITCH CEF 2–3",
+    "text": "Для чего используют SDM template?",
+    "options": [
+      "Распределять ограниченные аппаратные ресурсы между функциями",
+      "Выбирать пароль SSH",
+      "Задавать MAC каждого ПК",
+      "Изменять TTL"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Шаблон определяет профиль распределения ресурсов hardware tables."
+  },
+  {
+    "id": 82,
+    "topic": "SDM и troubleshooting",
+    "source": "Книга, стр. 30–31; SWITCH CEF 2–3",
+    "text": "Как посмотреть выбранный SDM template на Catalyst из примеров книги?",
+    "options": [
+      "show sdm prefer",
+      "show ip route",
+      "show interfaces status",
+      "show vlan brief"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Команда показывает текущий шаблон и соответствующие лимиты ресурсов."
+  },
+  {
+    "id": 83,
+    "topic": "SDM и troubleshooting",
+    "source": "Книга, стр. 30–31; SWITCH CEF 2–3",
+    "text": "Что нужно после изменения SDM template в рассматриваемых примерах Catalyst?",
+    "options": [
+      "Сохранить конфигурацию и перезагрузить устройство",
+      "Очистить только ARP",
+      "Переподключить один ПК",
+      "Сменить MAC-адрес"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "На этих платформах аппаратная память перераспределяется при загрузке; особенности других моделей проверяют отдельно."
+  },
+  {
+    "id": 84,
+    "topic": "SDM и troubleshooting",
+    "source": "Книга, стр. 30–31; SWITCH CEF 2–3",
+    "text": "Какое требование к SDM template на участниках stack указано в книге?",
+    "options": [
+      "Одинаковый шаблон",
+      "Разный шаблон на каждом участнике",
+      "Только один участник имеет шаблон",
+      "Шаблон зависит от IP management"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Для совместимой работы участники stack должны использовать одинаковый профиль."
+  },
+  {
+    "id": 85,
+    "topic": "SDM и troubleshooting",
+    "source": "Книга, стр. 30–31; SWITCH CEF 2–3",
+    "text": "Что следует проверить при проектировании large L3 distribution с большим числом префиксов?",
+    "options": [
+      "Лимит route entries в выбранном SDM и платформе",
+      "Только число медных портов",
+      "Только native VLAN",
+      "Только модель SFP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Даже быстрый коммутатор ограничен количеством поддерживаемых аппаратных записей."
+  },
+  {
+    "id": 86,
+    "topic": "SDM и troubleshooting",
+    "source": "Книга, стр. 30–31; SWITCH CEF 2–3",
+    "text": "На старом Catalyst 3560/3750 нужен IPv6 forwarding. Что проверить по уроку CEF 2?",
+    "options": [
+      "Наличие подходящего dual-stack SDM template",
+      "Номер native VLAN обязательно 6",
+      "Отключение CEF",
+      "Формат имени hostname"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "У описанных старых моделей аппаратная поддержка IPv6 зависит от SDM; для новых моделей правила могут отличаться."
+  },
+  {
+    "id": 87,
+    "topic": "SDM и troubleshooting",
+    "source": "Книга, стр. 30–31; SWITCH CEF 2–3",
+    "text": "Что может случиться при исчерпании ресурсов TCAM?",
+    "options": [
+      "Часть функций уйдёт в software path либо новые записи не установятся",
+      "Все интерфейсы автоматически удвоят скорость",
+      "Увеличится объём физической TCAM",
+      "Все маршруты станут connected"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Поведение зависит от платформы и ресурса; возможна деградация или отказ программирования."
+  },
+  {
+    "id": 88,
+    "topic": "SDM и troubleshooting",
+    "source": "Книга, стр. 30–31; SWITCH CEF 2–3",
+    "text": "Какую команду демонстрирует урок CEF 3 для просмотра использования TCAM на рассматриваемых Catalyst?",
+    "options": [
+      "show platform tcam utilization",
+      "show ip interface brief",
+      "show mac address-table dynamic",
+      "show vlan summary"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Это платформозависимая команда. Для других Catalyst следует смотреть соответствующий command reference."
+  },
+  {
+    "id": 89,
+    "topic": "SDM и troubleshooting",
+    "source": "Книга, стр. 30–31; SWITCH CEF 2–3",
+    "text": "В конфигурации старого IOS обнаружено no ip route-cache cef. Что разумно сделать первым?",
+    "options": [
+      "Проверить платформу, смысл команды и причину её наличия",
+      "Немедленно перезагрузить все коммутаторы",
+      "Считать это обязательным для trunk",
+      "Выключить CEF глобально"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Отключение CEF может перегрузить CPU; перед изменением нужно понять контекст и поддержку команды."
+  },
+  {
+    "id": 90,
+    "topic": "SDM и troubleshooting",
+    "source": "Книга, стр. 30–31; SWITCH CEF 2–3",
+    "text": "Освободится ли автоматически зарезервированная SDM-память после отключения CEF на рассматриваемом устройстве?",
+    "options": [
+      "Нет, профиль распределения остаётся",
+      "Да, вся память немедленно уйдёт в CAM",
+      "Да, удвоится IPv6 capacity",
+      "Да, после очистки ARP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Отключение функции не равно смене шаблона; в рассматриваемом примере ресурсы выделены при загрузке."
+  },
+  {
+    "id": 91,
+    "topic": "Hardware CEF, dCEF и HA",
+    "source": "Книга, стр. 27–30; SWITCH CEF 1; ROUTE CEF",
+    "text": "Где принимается forwarding decision при centralized forwarding?",
+    "options": [
+      "На центральном forwarding engine при RP",
+      "Всегда на входной line card",
+      "На соседнем роутере",
+      "В DNS"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "В централизованной архитектуре линейная карта направляет пакет центральному движку для принятия решения."
+  },
+  {
+    "id": 92,
+    "topic": "Hardware CEF, dCEF и HA",
+    "source": "Книга, стр. 27–30; SWITCH CEF 1; ROUTE CEF",
+    "text": "Где принимает решение о пересылке ingress line card при distributed forwarding?",
+    "options": [
+      "На своём локальном forwarding engine",
+      "Всегда на RP",
+      "На egress CPU удалённого роутера",
+      "В ARP-сервере"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Line card имеет локальные forwarding resources, полученные от control plane."
+  },
+  {
+    "id": 93,
+    "topic": "Hardware CEF, dCEF и HA",
+    "source": "Книга, стр. 27–30; SWITCH CEF 1; ROUTE CEF",
+    "text": "При dCEF входной и выходной интерфейсы на разных картах. Как идёт обычный транзит после lookup?",
+    "options": [
+      "Через switch fabric на egress line card",
+      "Через OSPF-процесс на RP для каждого пакета",
+      "Через management port",
+      "Всегда через CPU обеих карт"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Switch fabric передаёт трафик между картами; RP не обязан обрабатывать каждый пакет."
+  },
+  {
+    "id": 94,
+    "topic": "Hardware CEF, dCEF и HA",
+    "source": "Книга, стр. 27–30; SWITCH CEF 1; ROUTE CEF",
+    "text": "Что такое dCEF в аппаратной распределённой архитектуре?",
+    "options": [
+      "Распределение forwarding structures на line cards",
+      "Распределение VLAN по конечным ПК",
+      "Синхронизация паролей SSH",
+      "Только балансировка двух WAN-линий"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "dCEF позволяет линейным картам пересылать трафик на основе локальных копий данных."
+  },
+  {
+    "id": 95,
+    "topic": "Hardware CEF, dCEF и HA",
+    "source": "Книга, стр. 27–30; SWITCH CEF 1; ROUTE CEF",
+    "text": "Какова роль software CEF на hardware-based router?",
+    "options": [
+      "Программировать аппаратные forwarding structures",
+      "Заменить routing protocols",
+      "Выполнять исключительно MAC learning",
+      "Отключать ASIC при каждом изменении RIB"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Software CEF передаёт forwarding information аппаратному движку."
+  },
+  {
+    "id": 96,
+    "topic": "Hardware CEF, dCEF и HA",
+    "source": "Книга, стр. 27–30; SWITCH CEF 1; ROUTE CEF",
+    "text": "Чем NPU отличается от обычного ASIC в изложении книги?",
+    "options": [
+      "NPU программируемее и гибче",
+      "NPU всегда выполняет только ARP",
+      "ASIC всегда программнее NPU",
+      "NPU не работает с пакетами"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "NPU рассчитан на гибкую обработку, тогда как специализированный ASIC часто жёстче привязан к функциям."
+  },
+  {
+    "id": 97,
+    "topic": "Hardware CEF, dCEF и HA",
+    "source": "Книга, стр. 27–30; SWITCH CEF 1; ROUTE CEF",
+    "text": "Что синхронизирует SSO между active и standby RP?",
+    "options": [
+      "Конфигурацию и поддерживаемое состояние control plane",
+      "Только VLAN ID пакетов",
+      "Только MAC каждого кадра",
+      "Только кабельные тесты"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Checkpointing помогает standby RP быстро принять управление."
+  },
+  {
+    "id": 98,
+    "topic": "Hardware CEF, dCEF и HA",
+    "source": "Книга, стр. 27–30; SWITCH CEF 1; ROUTE CEF",
+    "text": "Почему одного SSO может быть недостаточно для непрерывной L3 forwarding?",
+    "options": [
+      "Routing adjacencies и маршруты могут требовать восстановления",
+      "SSO отключает все ASIC навсегда",
+      "SSO меняет IP-адреса пользователей",
+      "SSO удаляет все VLAN"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "NSF/NSR могут поддерживать forwarding во время восстановления control plane при соответствующих условиях."
+  },
+  {
+    "id": 99,
+    "topic": "Hardware CEF, dCEF и HA",
+    "source": "Книга, стр. 27–30; SWITCH CEF 1; ROUTE CEF",
+    "text": "Что означает CEF polarization в каскаде ECMP?",
+    "options": [
+      "Коррелированный выбор путей приводит к неравномерной загрузке",
+      "Разрушение всех MAC-записей",
+      "Переход IPv4 в IPv6",
+      "Ошибку настройки native VLAN"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Одинаковый алгоритм хеширования на последовательных узлах может повторно делить уже разделённые потоки."
+  },
+  {
+    "id": 100,
+    "topic": "Hardware CEF, dCEF и HA",
+    "source": "Книга, стр. 27–30; SWITCH CEF 1; ROUTE CEF",
+    "text": "Что помогает снизить CEF polarization при поддержке соответствующего алгоритма?",
+    "options": [
+      "Разные hash seeds/Universal ID на последовательных узлах",
+      "Одинаковые hash seeds везде",
+      "Выключение всех trunk",
+      "Увеличение TTL"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Разные параметры хеша уменьшают корреляцию выбора ECMP-путей; наличие настройки зависит от платформы."
+  },
+  {
+    "id": 101,
+    "topic": "STP · Основы и BPDU",
+    "source": "Cisco Press, стр. 36–38; SWITCH: STP",
+    "text": "Какие последствия возможны при L2-петле?",
+    "options": [
+      "Broadcast storm",
+      "MAC Flapping",
+      "Повторная доставка кадров",
+      "Уменьшение IP TTL на каждом L2-коммутаторе"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Петля размножает flooded frames, нарушает MAC learning и доставляет дубликаты; обычный L2 bridging не уменьшает TTL."
+  },
+  {
+    "id": 102,
+    "topic": "STP · Основы и BPDU",
+    "source": "Cisco Press, стр. 36–38; SWITCH: STP",
+    "text": "Почему один широковещательный Ethernet-кадр может циркулировать по замкнутому контуру?",
+    "options": [
+      "У Ethernet нет аналога IP TTL для обычного bridging",
+      "Каждый switch уменьшает TTL до 255",
+      "ARP автоматически очищает петлю",
+      "STP добавляет IP-заголовок"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Без разрыва логической петли копии кадра могут продолжать циркулировать."
+  },
+  {
+    "id": 103,
+    "topic": "STP · Основы и BPDU",
+    "source": "Cisco Press, стр. 36–38; SWITCH: STP",
+    "text": "Что происходит с физически резервным линком при стабильной STP-топологии?",
+    "options": [
+      "Он может оставаться физически up, но один порт не пересылает пользовательские кадры в данном дереве",
+      "Он всегда выключен административно",
+      "На нём обязательно отключается PHY",
+      "STP удаляет VLAN с обоих портов"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "STP формирует логическое дерево, не обязательно отключая физический интерфейс."
+  },
+  {
+    "id": 104,
+    "topic": "STP · Основы и BPDU",
+    "source": "Cisco Press, стр. 36–38; SWITCH: STP",
+    "text": "В логе MAC 0011.2233.4455 постоянно перемещается между Gi1/1 и Gi1/2 в VLAN 20. Как называется симптом?",
+    "options": [
+      "MAC Flapping",
+      "ARP aging",
+      "BPDU tunneling",
+      "VLAN pruning"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Один Source MAC многократно изучается на разных портах; возможная причина — L2-петля."
+  },
+  {
+    "id": 105,
+    "topic": "STP · Основы и BPDU",
+    "source": "Cisco Press, стр. 36–38; SWITCH: STP",
+    "text": "Какие данные несёт Configuration BPDU классического STP?",
+    "options": [
+      "Root Bridge ID",
+      "Root Path Cost",
+      "Bridge ID отправителя",
+      "Список IP-маршрутов OSPF"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "BPDU передаёт информацию для вычисления дерева, а не таблицу IP-маршрутизации."
+  },
+  {
+    "id": 106,
+    "topic": "STP · Основы и BPDU",
+    "source": "Cisco Press, стр. 36–38; SWITCH: STP",
+    "text": "Какой групповой MAC используется для стандартных IEEE STP BPDU?",
+    "options": [
+      "01:80:c2:00:00:00",
+      "ff:ff:ff:ff:ff:ff",
+      "01:00:5e:00:00:05",
+      "33:33:00:00:00:01"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "IEEE STP использует зарезервированный link-local multicast MAC; PVST+ также имеет собственную инкапсуляцию."
+  },
+  {
+    "id": 107,
+    "topic": "STP · Основы и BPDU",
+    "source": "Cisco Press, стр. 36–38; SWITCH: STP",
+    "text": "Что происходит при Blocking в классическом STP с обычными пользовательскими кадрами?",
+    "options": [
+      "Они не пересылаются и не используются для MAC learning",
+      "Они пересылаются без изучения MAC",
+      "Все кадры отправляются в Root Port",
+      "Изучаются только broadcast MAC"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Blocking исключает пользовательский forwarding и learning, но принимает BPDU."
+  },
+  {
+    "id": 108,
+    "topic": "STP · Основы и BPDU",
+    "source": "Cisco Press, стр. 36–38; SWITCH: STP",
+    "text": "Для чего используется TCN BPDU в классическом 802.1D?",
+    "options": [
+      "Сообщить об изменении L2-топологии",
+      "Передать MAC-таблицу соседу",
+      "Изменить VLAN ID",
+      "Проверить IP MTU"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "TCN сигнализирует о топологическом изменении в направлении Root Bridge."
+  },
+  {
+    "id": 109,
+    "topic": "STP · Основы и BPDU",
+    "source": "Cisco Press, стр. 36–38; SWITCH: STP",
+    "text": "Какой механизм устраняет логическую петлю, не лишая сеть физического резерва?",
+    "options": [
+      "Выбор активного дерева STP",
+      "Увеличение ARP timeout",
+      "Увеличение Ethernet MTU",
+      "Добавление статического маршрута на L2 switch"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "STP выбирает активные пути и удерживает избыточные порты в непересылающем состоянии."
+  },
+  {
+    "id": 110,
+    "topic": "STP · Основы и BPDU",
+    "source": "Cisco Press, стр. 36–38; SWITCH: STP",
+    "text": "В треугольнике из трёх switches, соединённых отдельными линками, сколько линков останется в активном дереве одного VLAN после сходимости?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Дерево из трёх вершин имеет два активных ребра; на третьем линке один конец блокирует forwarding."
+  },
+  {
+    "id": 111,
+    "topic": "STP · Root Bridge и Bridge ID",
+    "source": "Cisco Press, стр. 38–41; SWITCH: STP; PVST",
+    "text": "В VLAN 20 SW-A имеет priority 24576 и MAC 00ff.0000.0001, SW-B — 32768 и MAC 0000.0000.0001. Кто станет Root Bridge?",
+    "options": [
+      "SW-A",
+      "SW-B",
+      "Оба",
+      "Победит больший IP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Сначала сравнивается Bridge ID, в котором priority важнее MAC при одинаковом VLAN."
+  },
+  {
+    "id": 112,
+    "topic": "STP · Root Bridge и Bridge ID",
+    "source": "Cisco Press, стр. 38–41; SWITCH: STP; PVST",
+    "text": "У SW-A и SW-B priority 32768 в VLAN 10. MAC A = 0010.0000.0001, MAC B = 000f.ffff.ffff. Кто Root?",
+    "options": [
+      "SW-B",
+      "SW-A",
+      "Оба",
+      "Зависит от скорости портов"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "При равных priority и VLAN выигрывает меньший MAC."
+  },
+  {
+    "id": 113,
+    "topic": "STP · Root Bridge и Bridge ID",
+    "source": "Cisco Press, стр. 38–41; SWITCH: STP; PVST",
+    "text": "В VLAN 37 задан base priority 24576. Какое суммарное значение priority с Extended System ID появится в выводе?",
+    "options": [
+      "24613",
+      "24576",
+      "32768",
+      "25072"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "24576 + 37 = 24613."
+  },
+  {
+    "id": 114,
+    "topic": "STP · Root Bridge и Bridge ID",
+    "source": "Cisco Press, стр. 38–41; SWITCH: STP; PVST",
+    "text": "В VLAN 120 значение Bridge ID priority равно 32888. Чему равен base priority?",
+    "options": [
+      "32768",
+      "32888",
+      "28672",
+      "24576"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "32888 − 120 = 32768."
+  },
+  {
+    "id": 115,
+    "topic": "STP · Root Bridge и Bridge ID",
+    "source": "Cisco Press, стр. 38–41; SWITCH: STP; PVST",
+    "text": "Какие base priority допустимы при Extended System ID?",
+    "options": [
+      "0",
+      "4096",
+      "61440",
+      "32000"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Четыре старших бита задают priority с шагом 4096; остальные 12 бит — system ID extension."
+  },
+  {
+    "id": 116,
+    "topic": "STP · Root Bridge и Bridge ID",
+    "source": "Cisco Press, стр. 38–41; SWITCH: STP; PVST",
+    "text": "Какой Root Path Cost имеет сам Root Bridge?",
+    "options": [
+      "0",
+      "4",
+      "19",
+      "32768"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Путь к самому себе не требует прохождения через линк."
+  },
+  {
+    "id": 117,
+    "topic": "STP · Root Bridge и Bridge ID",
+    "source": "Cisco Press, стр. 38–41; SWITCH: STP; PVST",
+    "text": "Сколько Root Port имеет Root Bridge в одном экземпляре STP?",
+    "options": [
+      "0",
+      "1",
+      "По одному на trunk",
+      "По одному на VLAN даже внутри экземпляра"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Root Bridge не нуждается в пути к самому себе."
+  },
+  {
+    "id": 118,
+    "topic": "STP · Root Bridge и Bridge ID",
+    "source": "Cisco Press, стр. 38–41; SWITCH: STP; PVST",
+    "text": "В выводе show spanning-tree vlan 10 указано This bridge is the root. Что это значит?",
+    "options": [
+      "Локальный switch — Root Bridge VLAN 10",
+      "Сосед — Root Bridge",
+      "Все порты заблокированы",
+      "STP выключен"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Это прямой признак локального Root Bridge для указанного VLAN."
+  },
+  {
+    "id": 119,
+    "topic": "STP · Root Bridge и Bridge ID",
+    "source": "Cisco Press, стр. 38–41; SWITCH: STP; PVST",
+    "text": "Какой параметр следует изменить, чтобы предпочесть другой Root Bridge без замены MAC?",
+    "options": [
+      "Bridge priority для данного дерева",
+      "IP default gateway",
+      "Port speed на access-порту",
+      "ARP timeout"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Уменьшение bridge priority делает BID предпочтительнее."
+  },
+  {
+    "id": 120,
+    "topic": "STP · Root Bridge и Bridge ID",
+    "source": "Cisco Press, стр. 38–41; SWITCH: STP; PVST",
+    "text": "В VLAN 10 SW-A имеет меньший BID, но соединён с остальной сетью через 100 Мбит/с; SW-B имеет больший BID и 10 Гбит/с. Кто root при отсутствии иных switches?",
+    "options": [
+      "SW-A",
+      "SW-B",
+      "Оба",
+      "Зависит от Hello Time"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Скорость влияет на path cost, но не на выбор Root Bridge по BID."
+  },
+  {
+    "id": 121,
+    "topic": "STP · Root Port, Designated Port, Path Cost",
+    "source": "Cisco Press, стр. 39–46; SWITCH: STP; PVST",
+    "text": "SW получает одинаковый Root ID через Gi1/1 (advertised cost 4, local cost 19) и Gi1/2 (advertised cost 8, local cost 4). Какой Root Port?",
+    "options": [
+      "Gi1/2",
+      "Gi1/1",
+      "Оба",
+      "Ни один"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Итоговые стоимости 23 и 12 соответственно; меньшая — Gi1/2."
+  },
+  {
+    "id": 122,
+    "topic": "STP · Root Port, Designated Port, Path Cost",
+    "source": "Cisco Press, стр. 39–46; SWITCH: STP; PVST",
+    "text": "Два последовательных гигабитных линка, short path cost. Каков Root Path Cost?",
+    "options": [
+      "8",
+      "4",
+      "19",
+      "20000"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Каждый 1G link имеет cost 4 в short mode, суммарно 8."
+  },
+  {
+    "id": 123,
+    "topic": "STP · Root Port, Designated Port, Path Cost",
+    "source": "Cisco Press, стр. 39–46; SWITCH: STP; PVST",
+    "text": "Каков default cost для 10G при long path cost?",
+    "options": [
+      "2000",
+      "2",
+      "20000",
+      "200000"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Long mode использует значения с опорной скоростью 20 Тбит/с; 10G соответствует 2000."
+  },
+  {
+    "id": 124,
+    "topic": "STP · Root Port, Designated Port, Path Cost",
+    "source": "Cisco Press, стр. 39–46; SWITCH: STP; PVST",
+    "text": "На двух путях одинаковый Root ID и total cost. Sender BID A меньше B. Какой порт предпочтительнее?",
+    "options": [
+      "Порт к A",
+      "Порт к B",
+      "Порт с более высоким local priority",
+      "Порт с большим номером"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "После равного root path cost сравнивается Sender Bridge ID."
+  },
+  {
+    "id": 125,
+    "topic": "STP · Root Port, Designated Port, Path Cost",
+    "source": "Cisco Press, стр. 39–46; SWITCH: STP; PVST",
+    "text": "Два параллельных линка к одному upstream switch имеют равный cost. Upstream Port ID 128.5 и 64.9. Какой линк выберет downstream как Root Port?",
+    "options": [
+      "К 64.9",
+      "К 128.5",
+      "Оба",
+      "К тому, чей local Port ID выше"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Sender Port ID сравнивается целиком: priority 64 предпочтительнее 128, несмотря на больший номер."
+  },
+  {
+    "id": 126,
+    "topic": "STP · Root Port, Designated Port, Path Cost",
+    "source": "Cisco Press, стр. 39–46; SWITCH: STP; PVST",
+    "text": "У одного upstream switch два порта с одинаковым priority 128, номера 3 и 7; прочие критерии равны. Какой BPDU лучше?",
+    "options": [
+      "От порта 128.3",
+      "От порта 128.7",
+      "Одинаково во всех случаях",
+      "От порта с более высоким MAC клиента"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Меньший sender port number разрешает равенство при одинаковом port priority."
+  },
+  {
+    "id": 127,
+    "topic": "STP · Root Port, Designated Port, Path Cost",
+    "source": "Cisco Press, стр. 39–46; SWITCH: STP; PVST",
+    "text": "Два non-root switches соединены линком: A имеет root cost 8, B — 12. Их порты не являются Root Port. Какой конец станет Designated Port?",
+    "options": [
+      "A",
+      "B",
+      "Оба",
+      "Ни один"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "На сегменте DP выбирается по лучшему пути к корню, сначала по cost."
+  },
+  {
+    "id": 128,
+    "topic": "STP · Root Port, Designated Port, Path Cost",
+    "source": "Cisco Press, стр. 39–46; SWITCH: STP; PVST",
+    "text": "A и B имеют root cost 8, но BID B меньше. Кто получит DP на общем сегменте, если ни один порт не является RP?",
+    "options": [
+      "B",
+      "A",
+      "Оба",
+      "Выбирает STP по IP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "При равной стоимости побеждает меньший BID."
+  },
+  {
+    "id": 129,
+    "topic": "STP · Root Port, Designated Port, Path Cost",
+    "source": "Cisco Press, стр. 39–46; SWITCH: STP; PVST",
+    "text": "Сколько Designated Ports может быть на одном общем LAN-сегменте для одного дерева?",
+    "options": [
+      "1",
+      "0 в стабильной связной топологии",
+      "По числу подключённых switches",
+      "Всегда 2"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Для каждого сегмента избирается один Designated Port в данном экземпляре STP."
+  },
+  {
+    "id": 130,
+    "topic": "STP · Root Port, Designated Port, Path Cost",
+    "source": "Cisco Press, стр. 39–46; SWITCH: STP; PVST",
+    "text": "Как интерпретировать строку Gi1/0/2 Altn BLK 4 128.2 P2p?",
+    "options": [
+      "Alternate, не пересылает пользовательский трафик; cost 4",
+      "Root Port, forwarding",
+      "Порт err-disabled по BPDU Guard",
+      "Port priority 4"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Altn — alternate, BLK — blocking в CLI, cost 4, Port ID 128.2."
+  },
+  {
+    "id": 131,
+    "topic": "STP · Состояния, таймеры и TCN",
+    "source": "Cisco Press, стр. 37–38, 47–51; SWITCH: STP",
+    "text": "В каком состоянии классического STP switch начинает изучать Source MAC, ещё не пересылая пользовательские кадры?",
+    "options": [
+      "Learning",
+      "Listening",
+      "Blocking",
+      "Disabled"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Learning подготавливает MAC-таблицу до перехода в Forwarding."
+  },
+  {
+    "id": 132,
+    "topic": "STP · Состояния, таймеры и TCN",
+    "source": "Cisco Press, стр. 37–38, 47–51; SWITCH: STP",
+    "text": "В классическом STP какие состояния не пересылают пользовательские кадры, но участвуют в обработке BPDU на активном порту?",
+    "options": [
+      "Blocking",
+      "Listening",
+      "Learning",
+      "Forwarding"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Первые три состояния не выполняют user forwarding; Disabled в вопросе не рассматривается."
+  },
+  {
+    "id": 133,
+    "topic": "STP · Состояния, таймеры и TCN",
+    "source": "Cisco Press, стр. 37–38, 47–51; SWITCH: STP",
+    "text": "Какой стандартный Hello Time используется в классическом STP?",
+    "options": [
+      "2 с",
+      "15 с",
+      "20 с",
+      "30 с"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "По умолчанию Configuration BPDU генерируются Root Bridge каждые две секунды."
+  },
+  {
+    "id": 134,
+    "topic": "STP · Состояния, таймеры и TCN",
+    "source": "Cisco Press, стр. 37–38, 47–51; SWITCH: STP",
+    "text": "Какое стандартное значение Forward Delay?",
+    "options": [
+      "15 с",
+      "2 с",
+      "20 с",
+      "50 с"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Listening и Learning обычно используют по 15 секунд."
+  },
+  {
+    "id": 135,
+    "topic": "STP · Состояния, таймеры и TCN",
+    "source": "Cisco Press, стр. 37–38, 47–51; SWITCH: STP",
+    "text": "Какое стандартное значение Max Age?",
+    "options": [
+      "20 с",
+      "2 с",
+      "15 с",
+      "300 с"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Max Age ограничивает срок хранения полученной STP-информации."
+  },
+  {
+    "id": 136,
+    "topic": "STP · Состояния, таймеры и TCN",
+    "source": "Cisco Press, стр. 37–38, 47–51; SWITCH: STP",
+    "text": "Порт классического STP уже начал Listening, затем проходит Learning с default Forward Delay. Сколько времени до Forwarding без дополнительных задержек?",
+    "options": [
+      "30 с",
+      "15 с",
+      "20 с",
+      "50 с"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Два этапа по 15 секунд дают 30 секунд; ожидание Max Age сюда не входит."
+  },
+  {
+    "id": 137,
+    "topic": "STP · Состояния, таймеры и TCN",
+    "source": "Cisco Press, стр. 37–38, 47–51; SWITCH: STP",
+    "text": "При непрямом отказе STP требуется полный Max Age, затем Listening и Learning. Какова сумма стандартных таймеров?",
+    "options": [
+      "50 с",
+      "20 с",
+      "30 с",
+      "2 с"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "20 + 15 + 15 = 50 секунд; реальная задержка зависит от момента отказа и возраста BPDU."
+  },
+  {
+    "id": 138,
+    "topic": "STP · Состояния, таймеры и TCN",
+    "source": "Cisco Press, стр. 37–38, 47–51; SWITCH: STP",
+    "text": "Куда non-root switch отправляет TCN при классическом STP?",
+    "options": [
+      "В направлении Root Bridge через Root Port",
+      "На все access-порты",
+      "Только через blocked port",
+      "По IP-маршруту"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "TCN распространяется по дереву к корню, подтверждается вышестоящими switches."
+  },
+  {
+    "id": 139,
+    "topic": "STP · Состояния, таймеры и TCN",
+    "source": "Cisco Press, стр. 37–38, 47–51; SWITCH: STP",
+    "text": "Как классический STP реагирует на TC flag от Root Bridge в части MAC aging?",
+    "options": [
+      "Временно сокращает aging time до Forward Delay",
+      "Отключает MAC learning",
+      "Увеличивает aging до суток",
+      "Удаляет только ARP таблицу"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Сокращённый MAC aging помогает удалить устаревшие записи после изменения топологии."
+  },
+  {
+    "id": 140,
+    "topic": "STP · Состояния, таймеры и TCN",
+    "source": "Cisco Press, стр. 37–38, 47–51; SWITCH: STP",
+    "text": "Какая команда показывает число topology changes и время последнего изменения VLAN 20?",
+    "options": [
+      "show spanning-tree vlan 20 detail",
+      "show vlan brief",
+      "show ip route",
+      "show interfaces trunk"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Детальный вывод STP позволяет локализовать источник изменений."
+  },
+  {
+    "id": 141,
+    "topic": "STP · RSTP и быстрая сходимость",
+    "source": "Cisco Press, стр. 52–54; SWITCH: STP; PVST",
+    "text": "Какие состояния определены RSTP?",
+    "options": [
+      "Discarding",
+      "Learning",
+      "Forwarding",
+      "Listening"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "RSTP объединяет классические Disabled, Blocking и Listening в Discarding."
+  },
+  {
+    "id": 142,
+    "topic": "STP · RSTP и быстрая сходимость",
+    "source": "Cisco Press, стр. 52–54; SWITCH: STP; PVST",
+    "text": "Какая роль RSTP обозначает резервный путь к Root Bridge через другой switch?",
+    "options": [
+      "Alternate",
+      "Backup",
+      "Designated",
+      "Edge"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Alternate может заменить текущий Root Port при потере основного пути."
+  },
+  {
+    "id": 143,
+    "topic": "STP · RSTP и быстрая сходимость",
+    "source": "Cisco Press, стр. 52–54; SWITCH: STP; PVST",
+    "text": "Два порта одного switch подключены к одному shared сегменту, один DP. Как может называться второй порт в RSTP?",
+    "options": [
+      "Backup",
+      "Root",
+      "Master",
+      "Edge"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Backup — резерв для собственного Designated Port в том же сегменте."
+  },
+  {
+    "id": 144,
+    "topic": "STP · RSTP и быстрая сходимость",
+    "source": "Cisco Press, стр. 52–54; SWITCH: STP; PVST",
+    "text": "Какой тип линка позволяет Proposal/Agreement быстро синхронизировать соседние RSTP switches?",
+    "options": [
+      "Point-to-point",
+      "Обязательно shared half-duplex",
+      "Access только к компьютеру",
+      "Routed Port без STP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Быстрое согласование ролей применяется на point-to-point links между RSTP bridges."
+  },
+  {
+    "id": 145,
+    "topic": "STP · RSTP и быстрая сходимость",
+    "source": "Cisco Press, стр. 52–54; SWITCH: STP; PVST",
+    "text": "Full-duplex линк между двумя switches обычно определяется RSTP как какой тип?",
+    "options": [
+      "Point-to-point",
+      "Shared",
+      "Loopback",
+      "Disabled"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "По умолчанию full-duplex ассоциируется с P2P, half-duplex — с shared."
+  },
+  {
+    "id": 146,
+    "topic": "STP · RSTP и быстрая сходимость",
+    "source": "Cisco Press, стр. 52–54; SWITCH: STP; PVST",
+    "text": "Что означает Edge Port в RSTP?",
+    "options": [
+      "Порт к конечному устройству, который может сразу перейти в Forwarding",
+      "Root Port к ядру",
+      "Порт, который не принимает Ethernet",
+      "Порт только для MSTI 0"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Edge не должен образовывать мостовую петлю; при получении BPDU operational edge обычно теряется."
+  },
+  {
+    "id": 147,
+    "topic": "STP · RSTP и быстрая сходимость",
+    "source": "Cisco Press, стр. 52–54; SWITCH: STP; PVST",
+    "text": "В RSTP upstream предлагает новый Designated Port. Что должно произойти у downstream перед Agreement при принятии superior proposal?",
+    "options": [
+      "Синхронизация других non-edge designated ports, чтобы не образовать петлю",
+      "Все порты немедленно Forwarding",
+      "Удаление всех VLAN",
+      "Обязательная перезагрузка switch"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Proposal/Agreement допускает быстрый переход после подтверждения безопасной топологии."
+  },
+  {
+    "id": 148,
+    "topic": "STP · RSTP и быстрая сходимость",
+    "source": "Cisco Press, стр. 52–54; SWITCH: STP; PVST",
+    "text": "Кто генерирует BPDU в RSTP в стабильном дереве?",
+    "options": [
+      "Каждый bridge на своих соответствующих портах",
+      "Только Root Bridge, остальные никогда не генерируют",
+      "Только конечные хосты",
+      "Только switches с blocked ports"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "RSTP bridges периодически формируют собственные BPDU, а не только ретранслируют root BPDU."
+  },
+  {
+    "id": 149,
+    "topic": "STP · RSTP и быстрая сходимость",
+    "source": "Cisco Press, стр. 52–54; SWITCH: STP; PVST",
+    "text": "Что произойдёт при взаимодействии RSTP с классическим 802.1D на конкретном порту?",
+    "options": [
+      "На этом сегменте возможен переход к совместимому поведению с таймерами STP",
+      "Всегда сохраняется мгновенная сходимость",
+      "RSTP отключает весь switch",
+      "Все VLAN мигрируют в MST"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Совместимость со старым STP может ограничить быструю сходимость на соответствующем линке."
+  },
+  {
+    "id": 150,
+    "topic": "STP · RSTP и быстрая сходимость",
+    "source": "Cisco Press, стр. 52–54; SWITCH: STP; PVST",
+    "text": "Гарантирует ли RSTP сходимость за 50 мс при любой топологии и любом отказе?",
+    "options": [
+      "Нет, зависит от условий, типа линка и соседей",
+      "Да, всегда",
+      "Да, только если VLAN 1",
+      "Да, если Max Age = 20"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Десятки миллисекунд возможны при благоприятных условиях, но не являются универсальной гарантией."
+  },
+  {
+    "id": 151,
+    "topic": "PVST · Топология и распределение трафика",
+    "source": "Cisco Press, стр. 40–46, 57–65, 79–80; SWITCH: PVST",
+    "text": "Сколько независимых STP-деревьев поддерживает PVST+ для 25 активных VLAN при включённом STP для всех них?",
+    "options": [
+      "25",
+      "1",
+      "2",
+      "4094"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "PVST+ рассчитывает отдельную топологию для каждого VLAN."
+  },
+  {
+    "id": 152,
+    "topic": "PVST · Топология и распределение трафика",
+    "source": "Cisco Press, стр. 40–46, 57–65, 79–80; SWITCH: PVST",
+    "text": "В чём главное отличие Rapid PVST+ от PVST+?",
+    "options": [
+      "Использует механизмы RSTP для каждого VLAN",
+      "Не поддерживает VLAN",
+      "Использует только одно общее дерево",
+      "Не обрабатывает BPDU"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Rapid PVST+ сочетает per-VLAN топологии с быстрой сходимостью RSTP."
+  },
+  {
+    "id": 153,
+    "topic": "PVST · Топология и распределение трафика",
+    "source": "Cisco Press, стр. 40–46, 57–65, 79–80; SWITCH: PVST",
+    "text": "Какую команду используют на Cisco IOS для Rapid PVST+?",
+    "options": [
+      "spanning-tree mode rapid-pvst",
+      "spanning-tree mode rstp vlan all",
+      "spanning-tree mode rapid",
+      "spanning-tree mode mst"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Команда rapid-pvst выбирает соответствующий режим Cisco."
+  },
+  {
+    "id": 154,
+    "topic": "PVST · Топология и распределение трафика",
+    "source": "Cisco Press, стр. 40–46, 57–65, 79–80; SWITCH: PVST",
+    "text": "SW-A root для VLAN 10, SW-B root для VLAN 20. Зачем это делают при резервных uplinks?",
+    "options": [
+      "Чтобы разные VLAN могли использовать разные активные пути",
+      "Чтобы оба uplink всегда пересылали кадры одного VLAN по кругу",
+      "Чтобы отключить MAC learning",
+      "Чтобы объединить VLAN"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Per-VLAN root placement может распределить нагрузку, если топология и стоимости это позволяют."
+  },
+  {
+    "id": 155,
+    "topic": "PVST · Топология и распределение трафика",
+    "source": "Cisco Press, стр. 40–46, 57–65, 79–80; SWITCH: PVST",
+    "text": "Может ли Gi1/1 одновременно быть Forwarding в VLAN 10 и Blocking в VLAN 20 при PVST+?",
+    "options": [
+      "Да",
+      "Нет, STP всегда управляет физическим линком целиком",
+      "Только при отключённом STP",
+      "Только если порт routed"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Роли и состояния рассчитываются отдельно для каждого VLAN."
+  },
+  {
+    "id": 156,
+    "topic": "PVST · Топология и распределение трафика",
+    "source": "Cisco Press, стр. 40–46, 57–65, 79–80; SWITCH: PVST",
+    "text": "Какая команда задаёт base priority 8192 для VLAN 40?",
+    "options": [
+      "spanning-tree vlan 40 priority 8192",
+      "spanning-tree vlan 40 cost 8192",
+      "spanning-tree priority vlan 40 8192",
+      "switchport access vlan 8192"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bridge priority задаётся глобальной командой для нужного VLAN."
+  },
+  {
+    "id": 157,
+    "topic": "PVST · Топология и распределение трафика",
+    "source": "Cisco Press, стр. 40–46, 57–65, 79–80; SWITCH: PVST",
+    "text": "Что означает spanning-tree vlan 10 root secondary?",
+    "options": [
+      "Настроить priority так, чтобы switch был предпочтительным резервным кандидатом",
+      "Назначить отдельный Backup Port",
+      "Включить второй одновременно активный root VLAN 10",
+      "Настроить HSRP standby"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Макрос меняет bridge priority, а не создаёт роль второго активного root; выбор зависит от BID остальных."
+  },
+  {
+    "id": 158,
+    "topic": "PVST · Топология и распределение трафика",
+    "source": "Cisco Press, стр. 40–46, 57–65, 79–80; SWITCH: PVST",
+    "text": "Какой обычный base priority задаёт root secondary на Cisco IOS в примерах книги?",
+    "options": [
+      "28672",
+      "24576",
+      "32768",
+      "4096"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Макрос root secondary обычно устанавливает 28672; это не гарантия второго места при иных ручных настройках."
+  },
+  {
+    "id": 159,
+    "topic": "PVST · Топология и распределение трафика",
+    "source": "Cisco Press, стр. 40–46, 57–65, 79–80; SWITCH: PVST",
+    "text": "Какая команда на интерфейсе изменяет cost только VLAN 20 в PVST+?",
+    "options": [
+      "spanning-tree vlan 20 cost 10",
+      "spanning-tree mst 20 cost 10",
+      "spanning-tree vlan 20 priority 10",
+      "switchport trunk allowed vlan 10"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Per-VLAN cost меняет выбор пути для указанного дерева."
+  },
+  {
+    "id": 160,
+    "topic": "PVST · Топология и распределение трафика",
+    "source": "Cisco Press, стр. 40–46, 57–65, 79–80; SWITCH: PVST",
+    "text": "После удаления VLAN 30 из allowed list trunk какой инструмент покажет, что этот порт не участвует в STP VLAN 30?",
+    "options": [
+      "show spanning-tree vlan 30",
+      "show ip cef",
+      "show arp",
+      "show ip ospf neighbor"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Вывод конкретного VLAN позволяет проверить участие интерфейса; дополнительно полезен show interfaces trunk."
+  },
+  {
+    "id": 161,
+    "topic": "STP · Tuning и диагностика",
+    "source": "Cisco Press, стр. 57–65, 46–48; SWITCH: PVST; STP",
+    "text": "Где обычно разумно располагать Root Bridge кампусной сети с L2 access и L3-шлюзами на distribution?",
+    "options": [
+      "На уровне distribution возле границы L2/L3",
+      "На произвольном пользовательском switch",
+      "На ПК с наименьшим IP",
+      "На любом маршрутизируемом интерфейсе"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Управляемое размещение root помогает сделать трафик и резервные пути предсказуемыми."
+  },
+  {
+    "id": 162,
+    "topic": "STP · Tuning и диагностика",
+    "source": "Cisco Press, стр. 57–65, 46–48; SWITCH: PVST; STP",
+    "text": "Как включить long pathcost method на Cisco IOS?",
+    "options": [
+      "spanning-tree pathcost method long",
+      "spanning-tree cost long vlan all",
+      "spanning-tree mode long",
+      "spanning-tree pathcost 32"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Long method позволяет различать более высокие скорости; применение должно быть согласовано в топологии."
+  },
+  {
+    "id": 163,
+    "topic": "STP · Tuning и диагностика",
+    "source": "Cisco Press, стр. 57–65, 46–48; SWITCH: PVST; STP",
+    "text": "У двух uplink равные Root ID и Sender BID, path cost 4 каждый. На Gi1/2 локально устанавливают cost 2, upstream cost одинаков. Как меняется выбор?",
+    "options": [
+      "Gi1/2 становится предпочтительным Root Port",
+      "Gi1/1 всегда останется root",
+      "Оба становятся RP",
+      "Root Bridge обязательно меняется"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Меньшая локальная стоимость уменьшает total path cost и выигрывает до сравнения Port ID."
+  },
+  {
+    "id": 164,
+    "topic": "STP · Tuning и диагностика",
+    "source": "Cisco Press, стр. 57–65, 46–48; SWITCH: PVST; STP",
+    "text": "Как обычно повлиять на выбор downstream Root Port между параллельными равными линками без изменения cost?",
+    "options": [
+      "Уменьшить port priority на нужном upstream Designated Port",
+      "Увеличить priority нужного upstream порта",
+      "Поменять IP downstream",
+      "Настроить BPDU Filter"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "При прочих равных downstream выбирает меньший Sender Port ID."
+  },
+  {
+    "id": 165,
+    "topic": "STP · Tuning и диагностика",
+    "source": "Cisco Press, стр. 57–65, 46–48; SWITCH: PVST; STP",
+    "text": "Какая команда задаёт port priority 64 на интерфейсе для VLAN 10?",
+    "options": [
+      "spanning-tree vlan 10 port-priority 64",
+      "spanning-tree vlan 10 priority 64",
+      "spanning-tree port-priority vlan 10 64",
+      "spanning-tree vlan 10 cost 64"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Port priority конфигурируется в интерфейсном режиме, для VLAN 10 отдельно."
+  },
+  {
+    "id": 166,
+    "topic": "STP · Tuning и диагностика",
+    "source": "Cisco Press, стр. 57–65, 46–48; SWITCH: PVST; STP",
+    "text": "Какой набор допустим для Cisco STP port priority?",
+    "options": [
+      "0, 16, 32, …, 240",
+      "Любое целое от 0 до 65535",
+      "Только 4096 и 8192",
+      "1, 2, 3, 4"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Port priority имеет шаг 16; не путать с bridge priority (4096)."
+  },
+  {
+    "id": 167,
+    "topic": "STP · Tuning и диагностика",
+    "source": "Cisco Press, стр. 57–65, 46–48; SWITCH: PVST; STP",
+    "text": "В show spanning-tree root для VLAN 10 указано Cost 12 и Root Port Gi1/0/3. Что означает 12?",
+    "options": [
+      "Суммарный root path cost локального switch",
+      "Только стоимость Gi1/0/3",
+      "Количество BPDU",
+      "Priority Root Bridge"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Cost в этом выводе — стоимость всего пути к root."
+  },
+  {
+    "id": 168,
+    "topic": "STP · Tuning и диагностика",
+    "source": "Cisco Press, стр. 57–65, 46–48; SWITCH: PVST; STP",
+    "text": "Как увидеть одновременно локальный Bridge ID и Root ID конкретного VLAN?",
+    "options": [
+      "show spanning-tree vlan 20",
+      "show ip interface brief",
+      "show mac address-table dynamic",
+      "show cdp neighbors"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Обычный вывод STP для VLAN содержит обе идентичности и состояния портов."
+  },
+  {
+    "id": 169,
+    "topic": "STP · Tuning и диагностика",
+    "source": "Cisco Press, стр. 57–65, 46–48; SWITCH: PVST; STP",
+    "text": "Как проверить фактический Sender Port ID и BPDU counters на Gi1/0/2?",
+    "options": [
+      "show spanning-tree interface gi1/0/2 detail",
+      "show vlan id 20",
+      "show ip cef exact-route",
+      "show clock"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Детальный вывод интерфейса содержит designated port id и статистику BPDU."
+  },
+  {
+    "id": 170,
+    "topic": "STP · Tuning и диагностика",
+    "source": "Cisco Press, стр. 57–65, 46–48; SWITCH: PVST; STP",
+    "text": "Какую команду использовать для списка STP-портов в inconsistent state?",
+    "options": [
+      "show spanning-tree inconsistentports",
+      "show interfaces description",
+      "show mac address-table aging-time",
+      "show spanning-tree root secondary"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Команда показывает VLAN/инстанс, порт и вид inconsistency."
+  },
+  {
+    "id": 171,
+    "topic": "STP · Toolkit: PortFast и BPDU",
+    "source": "Cisco Press, стр. 66–74; SWITCH: STP Toolkit",
+    "text": "Что делает PortFast на порту к одиночному конечному хосту?",
+    "options": [
+      "Позволяет сразу перейти в Forwarding при поднятии линка",
+      "Полностью отключает STP",
+      "Блокирует все BPDU в обе стороны",
+      "Выбирает новый Root Bridge"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "PortFast/edge ускоряет начало forwarding, но STP остаётся активным."
+  },
+  {
+    "id": 172,
+    "topic": "STP · Toolkit: PortFast и BPDU",
+    "source": "Cisco Press, стр. 66–74; SWITCH: STP Toolkit",
+    "text": "Какое сочетание обычно применяют на клиентском access-порту, чтобы не допустить подключения чужого switch?",
+    "options": [
+      "PortFast и BPDU Guard",
+      "Root Guard и BPDU Filter",
+      "Loop Guard и PortFast",
+      "UDLD и выключенный STP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "PortFast ускоряет подключение, BPDU Guard реагирует на неожиданный BPDU."
+  },
+  {
+    "id": 173,
+    "topic": "STP · Toolkit: PortFast и BPDU",
+    "source": "Cisco Press, стр. 66–74; SWITCH: STP Toolkit",
+    "text": "Что происходит при получении любого BPDU на порту с явно включённым BPDU Guard?",
+    "options": [
+      "Порт переходит в err-disabled",
+      "Только superior BPDU блокирует порт",
+      "Порт становится Root Port",
+      "Порт игнорирует BPDU и продолжает forwarding"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "BPDU Guard защищает edge-порты отключением интерфейса при BPDU."
+  },
+  {
+    "id": 174,
+    "topic": "STP · Toolkit: PortFast и BPDU",
+    "source": "Cisco Press, стр. 66–74; SWITCH: STP Toolkit",
+    "text": "Как включить BPDU Guard глобально для PortFast-портов в классическом синтаксисе IOS?",
+    "options": [
+      "spanning-tree portfast bpduguard default",
+      "spanning-tree bpdufilter default",
+      "spanning-tree guard root",
+      "udld enable"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Глобальная настройка применяется к operational PortFast-портам."
+  },
+  {
+    "id": 175,
+    "topic": "STP · Toolkit: PortFast и BPDU",
+    "source": "Cisco Press, стр. 66–74; SWITCH: STP Toolkit",
+    "text": "Как включить BPDU Guard на конкретном интерфейсе независимо от глобального значения?",
+    "options": [
+      "spanning-tree bpduguard enable",
+      "spanning-tree bpduguard default",
+      "spanning-tree guard bpdu",
+      "spanning-tree portfast disable"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Интерфейсная команда явно включает BPDU Guard."
+  },
+  {
+    "id": 176,
+    "topic": "STP · Toolkit: PortFast и BPDU",
+    "source": "Cisco Press, стр. 66–74; SWITCH: STP Toolkit",
+    "text": "После устранения причины BPDU Guard err-disable как вручную восстановить порт?",
+    "options": [
+      "shutdown, затем no shutdown",
+      "clear ip route *",
+      "spanning-tree mode mst",
+      "clear mac address-table"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Административный цикл возвращает порт после удаления причины; без устранения причины он снова отключится."
+  },
+  {
+    "id": 177,
+    "topic": "STP · Toolkit: PortFast и BPDU",
+    "source": "Cisco Press, стр. 66–74; SWITCH: STP Toolkit",
+    "text": "Что позволяет автоматически повторно включать порт после BPDU Guard err-disable?",
+    "options": [
+      "errdisable recovery cause bpduguard",
+      "spanning-tree portfast default",
+      "spanning-tree guard root",
+      "spanning-tree pathcost method long"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "При настроенном recovery выполняется попытка восстановления после таймера, но причина должна быть устранена."
+  },
+  {
+    "id": 178,
+    "topic": "STP · Toolkit: PortFast и BPDU",
+    "source": "Cisco Press, стр. 66–74; SWITCH: STP Toolkit",
+    "text": "Чем опасно spanning-tree bpdufilter enable на линке между switches?",
+    "options": [
+      "Может подавить отправку и приём BPDU и создать L2-петлю",
+      "Всегда включает BPDU Guard",
+      "Всегда делает порт Root Port",
+      "Включает защиту UDLD"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Интерфейсное BPDU filtering фактически исключает обмен BPDU, скрывая петлю от STP."
+  },
+  {
+    "id": 179,
+    "topic": "STP · Toolkit: PortFast и BPDU",
+    "source": "Cisco Press, стр. 66–74; SWITCH: STP Toolkit",
+    "text": "Как обычно ведёт себя глобальный BPDU Filter на PortFast-порту при получении BPDU?",
+    "options": [
+      "Прекращает фильтрацию при потере operational PortFast, позволяя STP работать",
+      "Навсегда блокирует интерфейс",
+      "Всегда игнорирует BPDU как интерфейсный filter",
+      "Переводит порт в root-inconsistent"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Глобальный PortFast BPDU filter не эквивалентен принудительному interface BPDU filter."
+  },
+  {
+    "id": 180,
+    "topic": "STP · Toolkit: PortFast и BPDU",
+    "source": "Cisco Press, стр. 66–74; SWITCH: STP Toolkit",
+    "text": "Какое действие лучше предпринять при сообщении BLOCK_BPDUGUARD на абонентском порту?",
+    "options": [
+      "Проверить подключённое устройство и устранить причину до восстановления",
+      "Выключить STP во всех VLAN",
+      "Принудительно включить BPDU Filter для обхода защиты",
+      "Сменить priority Root Bridge"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "BPDU Guard сработал из-за неожиданного BPDU; обход защиты может вернуть петлю."
+  },
+  {
+    "id": 181,
+    "topic": "STP · Toolkit: Root Guard, Loop Guard, UDLD",
+    "source": "Cisco Press, стр. 66, 71–74; SWITCH: STP Toolkit; Cisco Support",
+    "text": "Root Guard получил superior BPDU от downstream. Какое состояние возникает?",
+    "options": [
+      "root-inconsistent",
+      "err-disabled",
+      "loop-inconsistent",
+      "Learning"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Cisco Root Guard блокирует STP forwarding как root-inconsistent, не переводя весь интерфейс в err-disabled; формулировка на стр. 66 книги уточнена по Cisco Support."
+  },
+  {
+    "id": 182,
+    "topic": "STP · Toolkit: Root Guard, Loop Guard, UDLD",
+    "source": "Cisco Press, стр. 66, 71–74; SWITCH: STP Toolkit; Cisco Support",
+    "text": "Как Root Guard восстанавливает порт после прекращения superior BPDU?",
+    "options": [
+      "Автоматически, когда информация перестаёт быть superior",
+      "Только после перезагрузки",
+      "Только после shutdown/no shutdown",
+      "Только после удаления VLAN"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Root Guard самостоятельно снимает inconsistent state при исчезновении причины."
+  },
+  {
+    "id": 183,
+    "topic": "STP · Toolkit: Root Guard, Loop Guard, UDLD",
+    "source": "Cisco Press, стр. 66, 71–74; SWITCH: STP Toolkit; Cisco Support",
+    "text": "Где логично применять Root Guard?",
+    "options": [
+      "На Designated Port в сторону downstream, где не должен появляться путь к root",
+      "На Root Port к легитимному корню",
+      "На каждом порту без анализа топологии",
+      "На routed интерфейсе"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Root Guard сохраняет проектную границу размещения корня."
+  },
+  {
+    "id": 184,
+    "topic": "STP · Toolkit: Root Guard, Loop Guard, UDLD",
+    "source": "Cisco Press, стр. 66, 71–74; SWITCH: STP Toolkit; Cisco Support",
+    "text": "У Alternate Port исчезли входящие BPDU при физически up линке. Какую защиту применяют, чтобы он не стал DP и не создал петлю?",
+    "options": [
+      "Loop Guard",
+      "PortFast",
+      "Root Guard",
+      "BPDU Filter"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Loop Guard удерживает порт в loop-inconsistent вместо перехода к опасному forwarding."
+  },
+  {
+    "id": 185,
+    "topic": "STP · Toolkit: Root Guard, Loop Guard, UDLD",
+    "source": "Cisco Press, стр. 66, 71–74; SWITCH: STP Toolkit; Cisco Support",
+    "text": "Как включить Loop Guard на конкретном порту в Cisco IOS?",
+    "options": [
+      "spanning-tree guard loop",
+      "spanning-tree guard root",
+      "spanning-tree loopguard enable port",
+      "udld reset"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Интерфейсная команда включает STP Loop Guard."
+  },
+  {
+    "id": 186,
+    "topic": "STP · Toolkit: Root Guard, Loop Guard, UDLD",
+    "source": "Cisco Press, стр. 66, 71–74; SWITCH: STP Toolkit; Cisco Support",
+    "text": "Что возвращает loop-inconsistent порт к нормальной работе?",
+    "options": [
+      "Возобновление корректных BPDU",
+      "Только ручное снятие err-disable",
+      "Новая запись ARP",
+      "Изменение native VLAN"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "При восстановлении BPDU Loop Guard автоматически снимает блокировку."
+  },
+  {
+    "id": 187,
+    "topic": "STP · Toolkit: Root Guard, Loop Guard, UDLD",
+    "source": "Cisco Press, стр. 66, 71–74; SWITCH: STP Toolkit; Cisco Support",
+    "text": "Как UDLD обнаруживает одностороннюю связь?",
+    "options": [
+      "Проверяет обмен идентификаторами устройств и портов с соседом",
+      "Измеряет IP TTL",
+      "Сравнивает только Bridge Priority",
+      "Просматривает DHCP leases"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "UDLD проверяет двунаправленность канала независимо от STP-ролей."
+  },
+  {
+    "id": 188,
+    "topic": "STP · Toolkit: Root Guard, Loop Guard, UDLD",
+    "source": "Cisco Press, стр. 66, 71–74; SWITCH: STP Toolkit; Cisco Support",
+    "text": "В UDLD aggressive потерян ранее установленный обмен с соседом и все повторные попытки без ответа. Какое действие ожидается?",
+    "options": [
+      "Отключение порта с ошибкой",
+      "Изменение VLAN priority",
+      "Перевод в STP Listening без отключения",
+      "Принудительный full-duplex"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Aggressive UDLD при неудаче повторных попыток может перевести порт в err-disabled."
+  },
+  {
+    "id": 189,
+    "topic": "STP · Toolkit: Root Guard, Loop Guard, UDLD",
+    "source": "Cisco Press, стр. 66, 71–74; SWITCH: STP Toolkit; Cisco Support",
+    "text": "Какая команда показывает UDLD-соседей?",
+    "options": [
+      "show udld neighbors",
+      "show spanning-tree root",
+      "show ip arp",
+      "show etherchannel summary"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "UDLD имеет собственную диагностику двунаправленного соседства."
+  },
+  {
+    "id": 190,
+    "topic": "STP · Toolkit: Root Guard, Loop Guard, UDLD",
+    "source": "Cisco Press, стр. 66, 71–74; SWITCH: STP Toolkit; Cisco Support",
+    "text": "Какие два механизма дополняют друг друга для защиты от односторонних отказов межкоммутаторных линков?",
+    "options": [
+      "Loop Guard",
+      "UDLD",
+      "BPDU Filter",
+      "PortFast"
+    ],
+    "correct": [
+      0,
+      1
+    ],
+    "explanation": "Loop Guard отслеживает потерю BPDU, UDLD проверяет двунаправленность физического канала."
+  },
+  {
+    "id": 191,
+    "topic": "MSTP · Instances, регионы и конфигурация",
+    "source": "Cisco Press, стр. 79–86; SWITCH: MST; MST Lab",
+    "text": "В MST VLAN 10,20,30 сопоставлены MSTI 1. Сколько отдельных деревьев строится для этих трёх VLAN?",
+    "options": [
+      "Одно общее дерево MSTI 1",
+      "Три",
+      "Два",
+      "Ни одного"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "VLAN одной MSTI разделяют топологию; IST существует отдельно."
+  },
+  {
+    "id": 192,
+    "topic": "MSTP · Instances, регионы и конфигурация",
+    "source": "Cisco Press, стр. 79–86; SWITCH: MST; MST Lab",
+    "text": "Что должно совпадать у соседних switches для одного MST region?",
+    "options": [
+      "Region name",
+      "Revision",
+      "VLAN-to-instance mapping",
+      "Bridge priority каждого switch"
+    ],
+    "correct": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Идентификатор региона зависит от имени, ревизии и digest отображения VLAN на MSTI; приоритеты могут различаться."
+  },
+  {
+    "id": 193,
+    "topic": "MSTP · Instances, регионы и конфигурация",
+    "source": "Cisco Press, стр. 79–86; SWITCH: MST; MST Lab",
+    "text": "Какой номер имеет Internal Spanning Tree (IST)?",
+    "options": [
+      "0",
+      "1",
+      "4094",
+      "32768"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "IST — обязательный MST instance 0."
+  },
+  {
+    "id": 194,
+    "topic": "MSTP · Instances, регионы и конфигурация",
+    "source": "Cisco Press, стр. 79–86; SWITCH: MST; MST Lab",
+    "text": "Куда попадает VLAN 77, если не назначен явно ни в одну другую MSTI?",
+    "options": [
+      "MST0",
+      "MST1",
+      "VLAN автоматически удаляется",
+      "В отдельное PVST-дерево"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "По умолчанию VLAN относятся к instance 0."
+  },
+  {
+    "id": 195,
+    "topic": "MSTP · Instances, регионы и конфигурация",
+    "source": "Cisco Press, стр. 79–86; SWITCH: MST; MST Lab",
+    "text": "Как MST переносит информацию о нескольких MSTI?",
+    "options": [
+      "В одном MST BPDU с дополнительными записями MSTI",
+      "Передаёт самостоятельный BPDU каждого VLAN как PVST",
+      "Использует OSPF LSA",
+      "Хранит её только в ARP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "MST BPDU включает информацию IST/CIST и записи других инстансов."
+  },
+  {
+    "id": 196,
+    "topic": "MSTP · Instances, регионы и конфигурация",
+    "source": "Cisco Press, стр. 79–86; SWITCH: MST; MST Lab",
+    "text": "Какая команда переводит switch в MST mode?",
+    "options": [
+      "spanning-tree mode mst",
+      "spanning-tree mode mstp vlan 1",
+      "spanning-tree mst enable",
+      "spanning-tree mode rapid-pvst"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "MST включается глобальным выбором режима spanning tree."
+  },
+  {
+    "id": 197,
+    "topic": "MSTP · Instances, регионы и конфигурация",
+    "source": "Cisco Press, стр. 79–86; SWITCH: MST; MST Lab",
+    "text": "Какая команда вводится в spanning-tree mst configuration для назначения VLAN 10 и 20 в MSTI 1?",
+    "options": [
+      "instance 1 vlan 10,20",
+      "spanning-tree vlan 10,20 mst 1",
+      "vlan 10,20 instance 0",
+      "instance 10 vlan 1,20"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Команда instance сопоставляет VLAN конкретному инстансу MST."
+  },
+  {
+    "id": 198,
+    "topic": "MSTP · Instances, регионы и конфигурация",
+    "source": "Cisco Press, стр. 79–86; SWITCH: MST; MST Lab",
+    "text": "Что произойдёт, если на соседнем switch совпадают name и revision, но VLAN 30 назначен другой MSTI?",
+    "options": [
+      "Возникнет граница MST regions",
+      "Конфигурация автоматически синхронизируется",
+      "Всё останется одним регионом",
+      "Switch обязательно уйдёт в err-disabled"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Различный mapping даёт другой digest; MST не реплицирует mapping автоматически."
+  },
+  {
+    "id": 199,
+    "topic": "MSTP · Instances, регионы и конфигурация",
+    "source": "Cisco Press, стр. 79–86; SWITCH: MST; MST Lab",
+    "text": "Как проверить region name, revision и VLAN mapping?",
+    "options": [
+      "show spanning-tree mst configuration",
+      "show vlan brief",
+      "show ip route",
+      "show spanning-tree root только"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Команда выводит параметры региона и сопоставление VLAN с инстансами."
+  },
+  {
+    "id": 200,
+    "topic": "MSTP · Instances, регионы и конфигурация",
+    "source": "Cisco Press, стр. 79–86; SWITCH: MST; MST Lab",
+    "text": "Какая команда устанавливает root priority 8192 для MSTI 2?",
+    "options": [
+      "spanning-tree mst 2 priority 8192",
+      "spanning-tree vlan 2 priority 8192",
+      "spanning-tree mst 8192 priority 2",
+      "spanning-tree mst configuration priority 2"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Priority для MST меняется по номеру инстанса в глобальном режиме."
+  },
+  {
+    "id": 201,
+    "topic": "MSTP · Tuning, границы и диагностика",
+    "source": "Cisco Press, стр. 83–91; SWITCH: MST; MST Lab",
+    "text": "Как сделать SW-A root MSTI 1, а SW-B root MSTI 2 при прочих равных?",
+    "options": [
+      "Задать меньший priority MSTI 1 на A и MSTI 2 на B",
+      "Установить одинаковый IP обоим",
+      "Включить BPDU Filter на обоих uplink",
+      "Изменить revision только на B"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Инстансы могут иметь разные root bridges и независимые активные пути при одинаковом mapping региона."
+  },
+  {
+    "id": 202,
+    "topic": "MSTP · Tuning, границы и диагностика",
+    "source": "Cisco Press, стр. 83–91; SWITCH: MST; MST Lab",
+    "text": "Как изменить локальный cost интерфейса для MSTI 2 на 3000?",
+    "options": [
+      "spanning-tree mst 2 cost 3000",
+      "spanning-tree vlan 2 cost 3000",
+      "spanning-tree mst cost 2 3000",
+      "spanning-tree mst 2 priority 3000"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Интерфейсная команда меняет стоимость только заданного MST instance."
+  },
+  {
+    "id": 203,
+    "topic": "MSTP · Tuning, границы и диагностика",
+    "source": "Cisco Press, стр. 83–91; SWITCH: MST; MST Lab",
+    "text": "Как проверить роли и состояния портов для MSTI 1?",
+    "options": [
+      "show spanning-tree mst 1",
+      "show vlan id 1",
+      "show ip cef",
+      "show interfaces status err-disabled"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Команда показывает MSTI 1, его root и состояния портов."
+  },
+  {
+    "id": 204,
+    "topic": "MSTP · Tuning, границы и диагностика",
+    "source": "Cisco Press, стр. 83–91; SWITCH: MST; MST Lab",
+    "text": "MSTI 1 включает VLAN 10 и 20. Можно ли в пределах одного MST-региона настроить разные STP-роли одного порта для этих VLAN без изменения mapping?",
+    "options": [
+      "Нет, они используют одну MSTI",
+      "Да, через разные base bridge priority VLAN",
+      "Да, через разные ARP timeouts",
+      "Да, через VTP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Для раздельных STP-топологий VLAN нужно разнести по различным MST instances."
+  },
+  {
+    "id": 205,
+    "topic": "MSTP · Tuning, границы и диагностика",
+    "source": "Cisco Press, стр. 83–91; SWITCH: MST; MST Lab",
+    "text": "VLAN 10 и 20 в одной MSTI, но на двух uplink один VLAN исключён на каждом по разному. Какой риск?",
+    "options": [
+      "STP-топология MSTI может блокировать единственный разрешённый путь конкретного VLAN",
+      "MST автоматически создаст два дерева",
+      "MST автоматически вернёт VLAN в allowed list",
+      "Увеличится IP TTL"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "MST считает одну топологию для VLAN в инстансе; несогласованное pruning способно нарушить связность."
+  },
+  {
+    "id": 206,
+    "topic": "MSTP · Tuning, границы и диагностика",
+    "source": "Cisco Press, стр. 83–91; SWITCH: MST; MST Lab",
+    "text": "Как внешний STP-switch воспринимает MST region?",
+    "options": [
+      "Как единый логический bridge для внешнего дерева",
+      "Как отдельную IP AS",
+      "Как одну VLAN без trunk",
+      "Как EtherChannel"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Внутренние MSTI скрыты за границей региона; внешнее дерево рассматривает регион как логическую сущность."
+  },
+  {
+    "id": 207,
+    "topic": "MSTP · Tuning, границы и диагностика",
+    "source": "Cisco Press, стр. 83–91; SWITCH: MST; MST Lab",
+    "text": "В MST конфигурационном режиме изменены name и mapping, но ещё не выполнен выход с применением. Что важно проверить?",
+    "options": [
+      "Выйти с применением и сверить активную конфигурацию show spanning-tree mst configuration",
+      "Перезагрузить switch, не сохраняя настройки",
+      "Изменить IP management",
+      "Очистить ARP"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "В IOS MST mapping активируется при выходе из MST configuration с применением изменений; проверяют активные значения."
+  },
+  {
+    "id": 208,
+    "topic": "MSTP · Tuning, границы и диагностика",
+    "source": "Cisco Press, стр. 83–91; SWITCH: MST; MST Lab",
+    "text": "Нужно ли обязательно увеличивать revision при любом изменении mapping для соответствия стандарту?",
+    "options": [
+      "Нет, но согласованное изменение revision полезно для администрирования",
+      "Да, иначе MST никогда не меняет digest",
+      "Да, но только на одном switch",
+      "Нет, revision вообще не сравнивается"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Revision — часть идентификатора региона; важно его совпадение, а не автоматическое увеличение."
+  },
+  {
+    "id": 209,
+    "topic": "MSTP · Tuning, границы и диагностика",
+    "source": "Cisco Press, стр. 83–91; SWITCH: MST; MST Lab",
+    "text": "Какой принцип безопасной интеграции MST region с PVST+ приведён в главе 4?",
+    "options": [
+      "Регион является root для всех VLAN внешней PVST+ топологии либо ни для одного",
+      "Регион обязательно root только для чётных VLAN",
+      "Назначить отдельный region для каждого access-порта",
+      "Выключить BPDU на boundary"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Согласованное положение root относительно границы позволяет избежать PVST simulation inconsistency."
+  },
+  {
+    "id": 210,
+    "topic": "MSTP · Tuning, границы и диагностика",
+    "source": "Cisco Press, стр. 83–91; SWITCH: MST; MST Lab",
+    "text": "На границе MST/PVST+ для разных VLAN получены противоречивые superior/inferior BPDU. Что нужно проверить прежде всего?",
+    "options": [
+      "Согласованность root placement и PVST simulation",
+      "DNS resolution",
+      "IP default route",
+      "Размер MTU на хосте"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Проверка PVST simulation предотвращает петли на boundary; корректируют приоритеты и топологию, не отключают защиту."
+  }
+]
